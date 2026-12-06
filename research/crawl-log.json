@@ -1,0 +1,1667 @@
+{
+  "crawledAt": "2026-12-06T16:30:56.321Z",
+  "origin": "https://www.healthsourcechiro.com",
+  "sitemaps": [
+    "https://www.healthsourcechiro.com/post-sitemap.xml",
+    "https://www.healthsourcechiro.com/page-sitemap.xml",
+    "https://www.healthsourcechiro.com/franchise-page-sitemap.xml",
+    "https://www.healthsourcechiro.com/location-sitemap.xml",
+    "https://www.healthsourcechiro.com/pain-injury-sitemap.xml",
+    "https://www.healthsourcechiro.com/service-sitemap.xml",
+    "https://www.healthsourcechiro.com/category-sitemap.xml",
+    "https://www.healthsourcechiro.com/product-category-sitemap.xml"
+  ],
+  "total": 262,
+  "ok": 262,
+  "failed": [],
+  "pages": [
+    {
+      "url": "https://www.healthsourcechiro.com/blog/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_f7aa5e.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/chiropractic-care-and-eye-health/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_chiropractic_care_and_eye_health_9aa312.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/hidden-symptoms-what-causes-shoulder-pain/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_hidden_symptoms_what_causes_shoulder_pain_4c6d9d.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/three-common-headaches-explained-by-healthsource/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_three_common_headaches_explained_by_healthsource_ca3214.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/what-is-vitamin-d/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_what_is_vitamin_d_be562b.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/five-functional-exercises-to-strengthen-your-core/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_five_functional_exercises_to_strengthen_your_core_c8fa8d.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/how-to-reduce-inflammation/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_how_to_reduce_inflammation_fd8ebe.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/the-healing-and-pain-relieving-powers-of-laser-therapy/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_the_healing_and_pain_relieving_powers_of_laser_therapy_aa8816.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/what-your-age-says-about-the-way-you-sleep/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_what_your_age_says_about_the_way_you_sleep_904245.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/is-your-gut-health-trying-to-tell-you-something/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_is_your_gut_health_trying_to_tell_you_something_0f3ae2.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/why-magnesium-might-be-the-mineral-your-body-is-missing/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_why_magnesium_might_be_the_mineral_your_body_is_missing_e1b5b1.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/wellness-benefits-of-chiropractic-adjustments/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_wellness_benefits_of_chiropractic_adjustments_2bd70b.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/benefits-of-omega-3-fish-oil-in-chiropractic-care/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_benefits_of_omega_3_fish_oil_in_chiropractic_care_ec4c48.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/can-cold-weather-cause-headaches/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_can_cold_weather_cause_headaches_0f3721.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/tech-neck-symptoms-causes-and-treatment/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_tech_neck_symptoms_causes_and_treatment_4ebabc.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/jaw-pain-headaches-and-tmj-disorder/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_jaw_pain_headaches_and_tmj_disorder_2965ac.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/workplace-injury-prevention-guide-essential-safety-tips/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_workplace_injury_prevention_guide_essential_safety_tips_289b0a.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/sleep-better-without-melatonin/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_sleep_better_without_melatonin_f30d80.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/how-to-increase-sleep-quality/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_how_to_increase_sleep_quality_f78a4e.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/do-i-have-a-herniated-disc/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_do_i_have_a_herniated_disc_0dccc9.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/laser-therapy-for-pain-vs-traditional-treatments/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_laser_therapy_for_pain_vs_traditional_treatments_c69b88.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/rethinking-fitness-is-the-10000-steps-a-day-rule-outdated/",
+      "sitemap": "post-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_rethinking_fitness_is_the_10000_steps_a_day_rule_outdated_e5fc12.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/home_6666cd.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/categories/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_categories_9cbeed.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_6ef8b2.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/find-clinic/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/find_clinic_24ceaa.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/about-healthsource/our-process/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/about_healthsource_our_process_843c7a.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/payment-assistance/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/payment_assistance_4ff94c.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/schedule-appointment/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/schedule_appointment_874648.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/good-faith-estimate/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/good_faith_estimate_fbc84d.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/accessibility-statement/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/accessibility_statement_794057.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/hipaa-notice/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/hipaa_notice_35b4bb.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/about-healthsource/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/about_healthsource_40017c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/about-healthsource/testimonials/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/about_healthsource_testimonials_fef35e.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/privacy-policy/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/privacy_policy_6b797c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/terms-of-use/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/terms_of_use_7eb5cc.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/sitemap/",
+      "sitemap": "page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/sitemap_0b1e2c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_278c70.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/request-franchise-information/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_request_franchise_information_4d4449.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/next-steps/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_next_steps_7c08c4.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/blog/interview-dr-chris-tomshack/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_blog_interview_dr_chris_tomshack_d6f97f.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/blog/interview-dr-maz-nejad/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_blog_interview_dr_maz_nejad_bd4ccd.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/blog/interview-healthsource-franchise-owner/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_blog_interview_healthsource_franchise_owner_56a5d9.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/seven-unique-revenue-streams/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_seven_unique_revenue_streams_c6fe65.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/blog/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_blog_c79b65.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/what-is-a-healthsource-franchise/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_what_is_a_healthsource_franchise_e8ad08.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/the-healthsource-story/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_the_healthsource_story_f8a101.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/demand-for-chiropractic-health-services/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_demand_for_chiropractic_health_services_c1f982.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/franchisee-testimonials/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_franchisee_testimonials_d7ab00.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/healthsource-thriving-in-a-rich-franchisee-culture/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_healthsource_thriving_in_a_rich_franchisee_culture_7558da.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/how-much-does-a-healthsource-chiropractic-franchise-cost/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_how_much_does_a_healthsource_chiropractic_franchise_cost_302391.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/healthsource-franchise-training-and-support/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_healthsource_franchise_training_and_support_0124cd.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/healthsource-faqs/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_healthsource_faqs_79a2a5.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/franchise/research/meet-the-healthsource-franchise-team/",
+      "sitemap": "franchise-page-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/franchise_research_meet_the_healthsource_franchise_team_da2366.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/bismarck/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_bismarck_df607c.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/littleton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_littleton_8b2b13.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/st-paul/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_st_paul_625440.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/burnsville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_burnsville_186bb2.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/casper/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_casper_47f8bd.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/chaska/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_chaska_0b273e.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/delano/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_delano_6dfb8b.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/foley/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_foley_bdbc63.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/goose-creek/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_goose_creek_f7dbfc.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/laporte/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_laporte_6944f1.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/medina/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_medina_8f56a3.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/minnetonka/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_minnetonka_bfe95b.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/north-penn/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_north_penn_14f89d.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/richfield-woodlake/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_richfield_woodlake_3332a8.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/sicklerville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_sicklerville_ed2558.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/watertown/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_watertown_edd15e.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/wellsburg/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_wellsburg_dc2c20.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/west-columbia/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_west_columbia_af2bfd.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/west-houston/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_west_houston_d78546.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/clemmons/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_clemmons_8ae4b6.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/northeast-columbia/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_northeast_columbia_504e30.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/lake-city/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_lake_city_ecf7e7.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/brookings/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_brookings_ce04cb.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/aurora/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_aurora_eacc0c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/lakeville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_lakeville_108a53.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/washington/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_washington_564c06.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/spearfish/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_spearfish_bd84a7.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/prior-lake/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_prior_lake_3e55e7.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/champlin/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_champlin_a90e48.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/pittsburgh/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_pittsburgh_00f644.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/highland/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_highland_14e878.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/hampton-cove/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_hampton_cove_1eabfe.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/rapid-city/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_rapid_city_44a534.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/anaheim/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_anaheim_8aec1a.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/pleasanton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_pleasanton_15ef7b.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/harvest/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_harvest_d4d4d3.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/denver-dtc/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_denver_dtc_c7bdb7.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/creekside/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_creekside_64df87.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/hermosa-beach/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_hermosa_beach_ca5c20.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/ladera-ranch/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_ladera_ranch_0344bd.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/rock-hill/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_rock_hill_adaaf7.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/cumming/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_cumming_bee32f.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/chapel-hill/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_chapel_hill_4df15a.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/chanhassen/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_chanhassen_c29569.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/woodbridge/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_woodbridge_bb6c60.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/ashburn/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_ashburn_db6ca6.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/lake-oswego/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_lake_oswego_121112.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/asheboro/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_asheboro_213e4f.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/atlanta/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_atlanta_62844a.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/milton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_milton_4c1a25.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/southwest-lubbock/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_southwest_lubbock_32aff8.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/florence/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_florence_0aa049.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/muscle-shoals/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_muscle_shoals_10fff4.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/henderson-green-valley/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_henderson_green_valley_f10fa8.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/mankato/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_mankato_3935c2.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/elk-river/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_elk_river_c0aec5.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/decatur/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_decatur_114fcf.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/valrico/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_valrico_77bbc2.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/marlboro/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_marlboro_2a2742.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/riverton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_riverton_07e31c.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/renton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_renton_90caac.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/crofton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_crofton_65f940.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/nederland/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_nederland_21da0c.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/butte/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_butte_014bed.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/lewisville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_lewisville_787c03.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/concord/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_concord_c0c7c3.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/north-mansfield/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_north_mansfield_1ae808.html",
+      "cached": true
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/pearland/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_pearland_1cf58e.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/west-des-moines/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_west_des_moines_cb9964.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/missoula/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_missoula_fbf754.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/marshall/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_marshall_f51a9b.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/arlington-matlock/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_arlington_matlock_cace36.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/athens/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_athens_c10837.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/south-bradenton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_south_bradenton_571294.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/doral/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_doral_b65283.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/north-fargo/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_north_fargo_bbbc21.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/hartselle/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_hartselle_570131.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/frisco/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_frisco_a236a7.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/covington/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_covington_7ec96e.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/mandeville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_mandeville_8067b9.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/new-prague/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_new_prague_ae7caa.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/thousand-oaks/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_thousand_oaks_4f51f6.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/meridian/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_meridian_6c258c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/plainfield/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_plainfield_e133ea.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/federal-way/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_federal_way_712b8a.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/strongsville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_strongsville_94f56c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/fairlawn/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_fairlawn_e5904c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/sioux-falls-south/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_sioux_falls_south_3cb4f3.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/ballwin/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_ballwin_410981.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/mira-loma/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_mira_loma_6a36ef.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/spanish-fort/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_spanish_fort_b36437.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/indian-land/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_indian_land_365760.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/brentwood/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_brentwood_e71028.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/bothell/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_bothell_c8a2d1.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/clive/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_clive_f66c9f.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/harpers-preserve/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_harpers_preserve_81175d.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/atascocita/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_atascocita_0202f4.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/troy/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_troy_1a867e.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/east-petersburg/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_east_petersburg_7b71b4.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/cary/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_cary_b0dd35.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/baraboo/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_baraboo_92cdc6.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/hermitage/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_hermitage_3222c8.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/clayton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_clayton_c992c1.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/chicago-wicker-park/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_chicago_wicker_park_2ae4ae.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/downtown-mokena/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_downtown_mokena_b8c549.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/sienna/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_sienna_21f71b.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/eden-prairie/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_eden_prairie_8dfa24.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/st-cloud/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_st_cloud_490689.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/pace/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_pace_6b42d5.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/pensacola/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_pensacola_793b4c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/north-milton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_north_milton_9b84c6.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/albertville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_albertville_f7634a.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/boardman/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_boardman_e604b3.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/clarksville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_clarksville_a8d25c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/manassas/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_manassas_3e62a8.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/rocky-river/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_rocky_river_1f6b1c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/duluth/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_duluth_aca3fd.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/exton/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_exton_a57335.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/naperville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_naperville_17f0fb.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/roseland/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_roseland_606a97.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/oviedo/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_oviedo_29e3e8.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/south-round-rock/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_south_round_rock_60fe9c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/st-peters/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_st_peters_c262ad.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/buffalo/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_buffalo_b8cf13.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/franklin/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_franklin_692407.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/murfreesboro/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_murfreesboro_3187d4.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/plymouth/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_plymouth_614816.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/southwest-fort-worth/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_southwest_fort_worth_7ab98f.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/burleson/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_burleson_f63c0b.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/huntsville-the-rocket-city/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_huntsville_the_rocket_city_a97863.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/huntsville-providence/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_huntsville_providence_e46830.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/county-line-road/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_county_line_road_3d2e2a.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/madison-hughes-road/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_madison_hughes_road_ca6dea.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/nine-mile/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_nine_mile_285665.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/downtown-pensacola/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_downtown_pensacola_453a8e.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/avon/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_avon_b1268e.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/meridianville/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_meridianville_d61979.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/cypress/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_cypress_b7f921.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/rogers/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_rogers_26e376.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/huntsville-merchants-walk/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_huntsville_merchants_walk_c0f6fc.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/lebanon/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_lebanon_5bf4c5.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/champaign/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_champaign_5a0b42.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/greensboro/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_greensboro_30e493.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/location/pasco/",
+      "sitemap": "location-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/location_pasco_1d194b.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_b002e8.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/injuries/workplace-injury/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_injuries_workplace_injury_795566.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/injuries/sports-injury/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_injuries_sports_injury_f80dbb.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/injuries/auto-injury/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_injuries_auto_injury_aef2f1.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/hip-knee-pain/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_lower_upper_extremity_pain_hip_knee_pain_80cee6.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/shoulder-arm-pain/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_lower_upper_extremity_pain_shoulder_arm_pain_e6b70a.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/foot-ankle-pain/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_lower_upper_extremity_pain_foot_ankle_pain_3bbd0a.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/injuries/personal-injury/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_injuries_personal_injury_640463.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/back-pain/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_spinal_pain_back_pain_ad66e1.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/sciatica/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_spinal_pain_sciatica_9c8a7a.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/carpal-tunnel/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_lower_upper_extremity_pain_carpal_tunnel_bf648c.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/headaches-migraines/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_spinal_pain_headaches_migraines_57cd58.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/pain-injuries-lower-upper-extremity-pain-tennis-golfers-elbow/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_pain_injuries_lower_upper_extremity_pain_tennis_golfers_elbow_c28823.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_lower_upper_extremity_pain_d90f11.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/pain-injuries-injuries-repetitive-stress-injuries/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_pain_injuries_injuries_repetitive_stress_injuries_39ca7d.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/injuries/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_injuries_02507d.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/neck-pain/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_spinal_pain_neck_pain_6c3107.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/",
+      "sitemap": "pain-injury-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/pain_injuries_spinal_pain_3df598.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "finalUrl": "https://www.healthsourcechiro.com/find-clinic/",
+      "file": "research/raw/pages/service_6007c2.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/chiropractic-care/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_chiropractic_care_5fe5a8.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/school-physicals/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_school_physicals_9794da.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/dot-physicals/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_dot_physicals_1a26ab.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/wellness-club/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_wellness_club_185400.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/prenatal-pediatric-care/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_prenatal_pediatric_care_5d11bd.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/orthotic-care/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_orthotic_care_7eaaaf.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/acupuncture/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_acupuncture_39da2e.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/nutrition-products/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_nutrition_products_713f7d.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/dry-needling/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_dry_needling_ead02e.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/sleep-optimization/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_sleep_optimization_7d3547.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/massage/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_massage_482103.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/laser-therapy/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_laser_therapy_783cc5.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/spinal-decompression/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_spinal_decompression_13d8f9.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/kinesiology-taping/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_kinesiology_taping_9de8c2.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/neuropathy-therapy/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_neuropathy_therapy_3d748d.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/sports-therapy/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_sports_therapy_805c53.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/progressive-rehab-functional-exercise/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_progressive_rehab_functional_exercise_dfb052.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/cupping/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_cupping_9498b2.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/service/shockwave-therapy/",
+      "sitemap": "service-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/service_shockwave_therapy_26f156.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/back-pain/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_back_pain_ab9303.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/carpal-tunnel/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_carpal_tunnel_ccccaf.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/chiropractic/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_chiropractic_aac891.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/chiropractic-adjustments/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_chiropractic_adjustments_0f32a6.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/chiropractic-benefits/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_chiropractic_benefits_85dcd1.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/foot-ankle-pain/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_foot_ankle_pain_c80eac.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/headaches-migraines/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_headaches_migraines_515892.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/hip-knee-pain/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_hip_knee_pain_615730.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/injuries/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_injuries_ed7d12.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/injury-prevention/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_injury_prevention_a663bc.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/neck-pain/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_neck_pain_92bfb3.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/personal-injury/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_personal_injury_349760.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/sciatica/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_sciatica_bfa87d.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/shoulder-arm-pain/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_shoulder_arm_pain_38ec80.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/sports-injury/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_sports_injury_ddbe89.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/blog/category/chiropractic-benefits/wellness/",
+      "sitemap": "category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/blog_category_chiropractic_benefits_wellness_2af0fe.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/best-sellers/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_best_sellers_726b0a.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/energy/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_energy_5aa343.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/heart-health/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_heart_health_e9e5d7.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/immune-system/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_immune_system_71da0f.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/movement/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_movement_f52269.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/muscle-bone-joint/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_muscle_bone_joint_25e4ca.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/pain-inflammation/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_pain_inflammation_7341f4.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/posture/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_posture_75a569.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/sleep/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_sleep_bd79f1.html"
+    },
+    {
+      "url": "https://www.healthsourcechiro.com/products/wellness/",
+      "sitemap": "product-category-sitemap.xml",
+      "status": 200,
+      "file": "research/raw/pages/products_wellness_e2b4d5.html"
+    }
+  ]
+}

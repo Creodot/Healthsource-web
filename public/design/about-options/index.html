@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About section — design options · HealthSource</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/brand/healthsource-favicon-3-300x300.png">
+<style>
+@font-face {
+  font-family: "Inter Tight";
+  src: url("/design/fonts/inter-tight-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --red: #eb0045;
+  --red-ink: #b80036;
+  --navy: #1d252d;
+  --ink: #0b0d10;
+  --muted: rgba(0, 0, 0, 0.62);
+  --faint: rgba(0, 0, 0, 0.48);
+  --line: rgba(0, 0, 0, 0.1);
+  --depth: #f3f3f2;
+  --radius: 8px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --font: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+  --chrome: #111316;
+  --chrome-2: #1b1e22;
+  --chrome-line: rgba(255, 255, 255, 0.12);
+  --chrome-muted: rgba(255, 255, 255, 0.62);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: var(--font);
+  background: var(--chrome);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; border-radius: var(--radius); }
+
+/* ------------------------------------------------------------ review chrome */
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+  padding: 14px 24px;
+  background: rgba(17, 19, 22, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--chrome-line);
+}
+.bar h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.bar h1 img { width: 26px; height: 26px; }
+.bar h1 span { color: var(--chrome-muted); font-weight: 400; }
+.seg {
+  display: inline-flex;
+  margin: 0;
+  padding: 3px;
+  border: 1px solid var(--chrome-line);
+  border-radius: var(--radius);
+  background: var(--chrome-2);
+}
+.seg legend {
+  position: absolute;
+  width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);
+}
+.seg-label { font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--chrome-muted); margin-right: 10px; }
+.group { display: flex; align-items: center; }
+.seg label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  color: var(--chrome-muted);
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+.seg input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.seg label:has(input:checked) { background: #fff; color: var(--ink); }
+.seg label:has(input:focus-visible) { outline: 2px solid var(--red); outline-offset: 2px; }
+.seg b {
+  display: inline-grid; place-items: center;
+  width: 20px; height: 20px; border-radius: 4px;
+  font-size: 12px; background: rgba(255,255,255,0.1);
+}
+.seg label:has(input:checked) b { background: var(--red); color: #fff; }
+.note {
+  flex: 1 1 260px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--chrome-muted);
+  text-align: right;
+}
+
+.stage {
+  padding: 28px 24px 64px;
+  display: grid;
+  justify-items: center;
+}
+/* the scaled desktop frame keeps its 1440px layout box, so the wrapper clips it to the scaled size */
+.frame-wrap { width: 100%; max-width: 1440px; overflow: hidden; }
+.frame-wrap[data-view="mobile"] { width: min(390px, 100%); overflow: visible; }
+.frame {
+  width: 1440px;
+  transform-origin: 0 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+}
+.frame-wrap[data-view="mobile"] .frame {
+  width: 100%;
+  transform: none !important;
+  border: 1px solid #2a2e33;
+}
+.caption {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--chrome-muted);
+  justify-self: start;
+  width: 100%;
+  max-width: 1440px;
+}
+.frame-wrap[data-view="mobile"] ~ .caption, .stage:has([data-view="mobile"]) .caption { max-width: 390px; }
+
+/* ------------------------------------------------------------ mock page */
+.page {
+  container: page / inline-size;
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.25;
+}
+.page p, .page h2, .page h3, .page ul, .page ol, .page figure { margin: 0; }
+.wrap { padding-inline: 32px; max-width: 1600px; margin-inline: auto; }
+.label { font-size: 12px; line-height: 16px; letter-spacing: 0.75px; font-weight: 500; text-transform: uppercase; color: var(--faint); }
+
+/* nav (state when About is under it: white bar, navy lockup, hairline) */
+.nav {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 88px; padding-inline: 32px;
+  background: #fff; border-bottom: 1px solid rgba(29, 37, 45, 0.08);
+}
+.nav__brand { display: flex; align-items: center; gap: 14px; }
+.nav__mark { width: 44px; height: 44px; }
+.nav__full { width: 134px; height: auto; }
+.nav__right { display: flex; align-items: center; gap: 30px; font-size: 17px; color: var(--navy); }
+.nav__find { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.nav__phone { display: flex; align-items: center; gap: 8px; }
+.nav__menu { display: flex; align-items: center; gap: 10px; letter-spacing: 0.02em; }
+.nav__dots { display: grid; grid-template-columns: 5px 5px; gap: 3px; }
+.nav__dots i { width: 5px; height: 5px; background: currentColor; }
+
+/* hero tail (previous section) */
+.hero-tail {
+  position: relative;
+  height: 210px;
+  background: #111 url("/media/polished/clinic-hero.png") 60% 88% / cover no-repeat;
+  color: #fff;
+  overflow: hidden;
+}
+.hero-tail::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.6)); }
+.hero-tail__inner { position: relative; z-index: 1; height: 100%; display: flex; align-items: flex-end; padding-bottom: 40px; }
+.hero-search {
+  display: flex; align-items: stretch; gap: 0;
+  width: min(820px, 100%);
+  padding: 6px; border-radius: var(--radius); background: #fff; color: var(--ink);
+}
+.hero-search div { flex: 1; padding: 10px 18px; border-right: 1px solid rgba(0,0,0,0.12); }
+.hero-search div:nth-child(2) { border-right: 0; }
+.hero-search small { display: block; font-size: 12px; font-weight: 600; }
+.hero-search span { font-size: 15px; color: var(--faint); }
+.hero-search b {
+  display: inline-flex; align-items: center; padding: 0 30px; border-radius: 6px;
+  background: var(--red); color: #fff; font-size: 16px;
+}
+
+/* next section (services intro, black) */
+.next {
+  background: #000; color: #fff;
+  padding: 96px 32px 0;
+}
+.next__grid { display: grid; grid-template-columns: 5fr 7fr; gap: 96px; align-items: start; }
+.next .label { color: rgba(255,255,255,0.48); }
+.next h2 { margin-top: 20px; font-size: 48px; line-height: 1; letter-spacing: -0.03em; font-weight: 400; max-width: 11em; }
+.next ol { list-style: none; padding: 0; border-top: 1px solid rgba(255,255,255,0.16); }
+.next li { display: grid; grid-template-columns: 48px 1fr 44px; align-items: center; gap: 16px; padding: 22px 0; border-bottom: 1px solid rgba(255,255,255,0.16); }
+.next li small { color: rgba(255,255,255,0.48); font-size: 13px; }
+.next li span { font-size: 40px; letter-spacing: -0.03em; }
+.next li i { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.32); display: grid; place-items: center; font-style: normal; }
+.next__fade { height: 40px; }
+
+/* shared icon tile */
+.ico {
+  flex: none;
+  display: grid; place-items: center;
+  width: 44px; height: 44px;
+  border-radius: var(--radius);
+  background: rgba(235, 0, 69, 0.08);
+  color: var(--red);
+}
+.ico svg { width: 24px; height: 24px; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 24px; border-radius: var(--radius);
+  background: var(--red); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none;
+}
+.arrow { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.arrow i { width: 22px; height: 22px; border-radius: 50%; background: rgba(0,0,0,0.08); display: grid; place-items: center; font-style: normal; font-size: 13px; }
+
+/* ================================================= CURRENT (reference) */
+.cur { padding: 140px 32px; }
+.cur__grid { display: grid; grid-template-columns: 1fr 2fr; gap: 32px; }
+.cur h2 { font-size: 48px; line-height: 1; letter-spacing: -0.03em; font-weight: 400; max-width: 17.5em; }
+.cur__p { margin-top: 32px !important; max-width: 640px; font-size: 20px; line-height: 1.3; color: var(--muted); }
+.cur__chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 40px !important; list-style: none; padding: 0; }
+.cur__chips li { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 16px 6px 8px; border-radius: var(--radius); background: #ececec; font-size: 14px; }
+.cur__chips img { width: 28px; height: 28px; }
+.cur__cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 100px; }
+.cur__card { min-height: 320px; padding: 32px; border-radius: var(--radius); box-shadow: 0 48px 64px -24px rgba(0,0,0,0.1), 0 8px 24px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between; }
+.cur__card header { display: flex; justify-content: space-between; align-items: center; font-size: 12px; }
+.cur__card header img { width: 36px; height: 36px; }
+.cur__card h3 { font-size: 30px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 400; }
+.cur__card p { margin-top: 24px; color: var(--muted); }
+
+/* ================================================= OPTION A · Refined */
+.a { padding: 120px 32px 128px; }
+.a__head {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 32px 96px;
+  align-items: end;
+}
+.a__kicker { display: flex; align-items: center; gap: 12px; margin-bottom: 24px !important; }
+.a__kicker::before { content: ""; width: 28px; height: 2px; background: var(--red); }
+.a h2 { font-size: 56px; line-height: 1; letter-spacing: -0.035em; font-weight: 400; text-wrap: balance; max-width: 13em; }
+.a h2 em { font-style: normal; color: var(--faint); }
+.a__lead { font-size: 19px; line-height: 1.4; color: var(--muted); text-wrap: pretty; max-width: 34em; }
+.a__features {
+  list-style: none; padding: 0;
+  margin-top: 64px !important;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.a__features li {
+  display: flex; align-items: center; gap: 14px;
+  padding: 22px 20px 22px 0;
+  font-size: 16px; line-height: 1.25; font-weight: 500;
+}
+.a__features li + li { padding-left: 20px; border-left: 1px solid var(--line); }
+.a__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
+.a__card {
+  display: grid; align-content: start; gap: 14px;
+  padding: 28px;
+  border-radius: var(--radius);
+  background: var(--depth);
+  transition: background-color 0.35s var(--ease);
+}
+.a__card:hover { background: #ededeb; }
+.a__card header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+.a__num { font-size: 13px; font-weight: 600; letter-spacing: 0.06em; color: var(--red); }
+.a__card .ico { background: #fff; }
+.a__card h3 { font-size: 26px; line-height: 1.08; letter-spacing: -0.03em; font-weight: 400; text-wrap: balance; }
+.a__card p { color: var(--muted); line-height: 1.4; }
+
+/* ================================================= OPTION B · Proof-led */
+.b { padding: 120px 32px 128px; }
+.b__top {
+  display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: 32px 80px; align-items: end;
+  padding-bottom: 48px; border-bottom: 1px solid var(--ink);
+}
+.b h2 { margin-top: 20px !important; font-size: 64px; line-height: 0.98; letter-spacing: -0.04em; font-weight: 400; text-wrap: balance; max-width: 12.5em; }
+.b h2 span { color: var(--red); }
+.b__lead { font-size: 17px; line-height: 1.45; color: var(--muted); text-wrap: pretty; }
+.b__lead + .arrow { margin-top: 20px; }
+.b__proof { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.b__proof li {
+  display: grid; align-content: start; gap: 12px;
+  padding: 40px 40px 44px 0;
+}
+.b__proof li + li { padding-left: 40px; border-left: 1px solid var(--line); }
+.b__proof .b__fig { font-size: 76px; line-height: 0.9; letter-spacing: -0.05em; color: var(--red); font-weight: 400; }
+.b__proof .b__fig small { font-size: 28px; letter-spacing: -0.03em; color: var(--ink); margin-left: 6px; }
+.b__proof .b__fig--words { font-size: 40px; line-height: 1.02; letter-spacing: -0.035em; padding-top: 18px; color: var(--ink); max-width: 11em; }
+.b__proof h3 { margin-top: 12px; font-size: 20px; line-height: 1.15; letter-spacing: -0.015em; font-weight: 600; }
+.b__proof p { color: var(--muted); line-height: 1.4; max-width: 26em; }
+.b__rail {
+  display: grid; grid-template-columns: auto repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  border-radius: var(--radius);
+  background: var(--depth);
+}
+.b__rail > p { display: flex; align-items: center; padding: 0 28px; font-weight: 600; font-size: 15px; white-space: nowrap; border-right: 1px solid var(--line); }
+.b__rail ul { display: contents; list-style: none; }
+.b__rail li { display: flex; align-items: center; gap: 14px; padding: 20px 22px; font-size: 15px; line-height: 1.25; }
+.b__rail li + li { border-left: 1px solid var(--line); }
+.b__rail .ico { width: 40px; height: 40px; background: #fff; }
+
+/* ------------------------------------------------------------ mobile reflow (390) */
+@container page (max-width: 760px) {
+  .wrap, .a, .b, .cur, .next { padding-inline: 16px; }
+  .nav { height: 76px; padding-inline: 16px; }
+  .nav__mark { width: 34px; height: 34px; }
+  .nav__full { width: 107px; }
+  .nav__find, .nav__phone span { display: none; }
+  .nav__right { gap: 20px; font-size: 15px; }
+  .hero-tail { height: 230px; background-position: 62% 90%; }
+  .hero-tail__inner { padding-bottom: 20px; }
+  .hero-search { flex-direction: column; }
+  .hero-search div { border-right: 0; border-bottom: 1px solid rgba(0,0,0,0.12); padding: 8px 12px; }
+  .hero-search b { min-height: 44px; justify-content: center; margin-top: 6px; }
+
+  .cur { padding-block: 80px; }
+  .cur__grid { grid-template-columns: 1fr; gap: 24px; }
+  .cur h2 { font-size: 32px; }
+  .cur__p { font-size: 18px; }
+  .cur__cards { grid-template-columns: 1fr; margin-top: 56px; }
+  .cur__card { min-height: 240px; }
+  .cur__card h3 { font-size: 24px; }
+
+  .a { padding-block: 72px 80px; }
+  .a__head { grid-template-columns: 1fr; gap: 20px; }
+  .a h2 { font-size: 36px; }
+  .a__lead { font-size: 17px; }
+  .a__features { grid-template-columns: 1fr; margin-top: 36px !important; }
+  .a__features li, .a__features li + li { padding: 14px 0; border-left: 0; }
+  .a__features li + li { border-top: 1px solid var(--line); }
+  .a__cards { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; }
+  .a__card { padding: 22px; }
+  .a__card header { margin-bottom: 8px; }
+  .a__card h3 { font-size: 23px; }
+
+  .b { padding-block: 72px 80px; }
+  .b__top { grid-template-columns: 1fr; gap: 20px; padding-bottom: 28px; }
+  .b h2 { font-size: 38px; }
+  .b__proof { grid-template-columns: 1fr; }
+  .b__proof li, .b__proof li + li { padding: 28px 0; border-left: 0; }
+  .b__proof li + li { border-top: 1px solid var(--line); }
+  .b__proof .b__fig { font-size: 60px; }
+  .b__proof .b__fig--words { font-size: 32px; padding-top: 0; }
+  .b__rail { grid-template-columns: 1fr 1fr; }
+  .b__rail > p { grid-column: 1 / -1; padding: 16px 18px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .b__rail li { padding: 16px; align-items: flex-start; flex-direction: column; gap: 10px; }
+  .b__rail li + li { border-left: 0; }
+  .b__rail li:nth-of-type(even) { border-left: 1px solid var(--line); }
+  .b__rail li:nth-of-type(n + 3) { border-top: 1px solid var(--line); }
+
+  .next { padding-top: 72px; }
+  .next__grid { grid-template-columns: 1fr; gap: 32px; }
+  .next h2 { font-size: 34px; }
+  .next li { grid-template-columns: 32px 1fr 36px; gap: 12px; }
+  .next li span { font-size: 26px; }
+  .next li i { width: 36px; height: 36px; }
+}
+
+.variant[hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .variant:not([hidden]) { animation: show 0.5s var(--ease) both; }
+  @keyframes show { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+}
+@media (max-width: 720px) {
+  .note { text-align: left; }
+  .bar { padding: 12px 16px; }
+  .stage { padding: 20px 12px 48px; }
+}
+</style>
+</head>
+<body>
+
+<!-- reusable line icons (24px grid, 1.6 stroke) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-eval" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5"/><path d="m8.5 12.5 2.2 2.2 4.8-4.8"/></symbol>
+    <symbol id="i-xray" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M12 6.5v11M9 8.5h6M8.5 11.5h7M9 14.5h6"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></symbol>
+    <symbol id="i-ins" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 14.5h4"/></symbol>
+    <symbol id="i-care" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10Z"/></symbol>
+    <symbol id="i-tech" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-today" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3.2 1.8h2.6l1.2 3.1-1.6 1.1a8.6 8.6 0 0 0 4.6 4.6l1.1-1.6 3.1 1.2v2.6c0 .7-.6 1.3-1.3 1.3C6.7 14.1 1.9 9.3 1.9 3.1c0-.7.6-1.3 1.3-1.3Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="bar">
+  <h1><img src="/brand/HealthSource-HS-mark.svg" alt="" width="26" height="26">About section <span>· design options</span></h1>
+  <form class="group" aria-label="Preview controls" onsubmit="return false" style="display:flex;flex-wrap:wrap;gap:16px 24px">
+    <div class="group">
+      <span class="seg-label" id="opt-label">Design</span>
+      <fieldset class="seg" aria-labelledby="opt-label">
+        <legend>Design</legend>
+        <label><input type="radio" name="opt" value="a" checked><b>A</b>Refined</label>
+        <label><input type="radio" name="opt" value="b"><b>B</b>Proof-led</label>
+        <label><input type="radio" name="opt" value="current">Current</label>
+      </fieldset>
+    </div>
+    <div class="group">
+      <span class="seg-label" id="view-label">View</span>
+      <fieldset class="seg" aria-labelledby="view-label">
+        <legend>View</legend>
+        <label><input type="radio" name="view" value="desktop" checked>Desktop</label>
+        <label><input type="radio" name="view" value="mobile">Mobile</label>
+      </fieldset>
+    </div>
+  </form>
+  <p class="note" id="note" aria-live="polite"></p>
+</header>
+
+<main class="stage">
+  <p class="caption" id="caption"></p>
+  <div class="frame-wrap" id="wrap" data-view="desktop">
+    <div class="frame" id="frame">
+      <div class="page">
+        <!-- nav, as it looks while the About section is under it -->
+        <div class="nav" aria-hidden="true">
+          <div class="nav__brand">
+            <img class="nav__mark" src="/brand/HealthSource-HS-mark.svg" alt="">
+            <img class="nav__full" src="/brand/HealthSource-Logo-full.svg" alt="">
+          </div>
+          <div class="nav__right">
+            <span class="nav__find">Find a Clinic</span>
+            <span class="nav__phone"><svg width="15" height="15"><use href="#i-phone"/></svg><span>(803) 939-0785</span></span>
+            <span class="nav__menu">MENU <span class="nav__dots"><i></i><i></i><i></i><i></i></span></span>
+          </div>
+        </div>
+
+        <!-- previous section: end of the hero -->
+        <div class="hero-tail" aria-hidden="true">
+          <div class="wrap hero-tail__inner">
+            <div class="hero-search">
+              <div><small>What?</small><span>Any service</span></div>
+              <div><small>Where?</small><span>City, state or ZIP</span></div>
+              <b>Search</b>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================================ OPTION A -->
+        <section class="variant a" data-variant="a" aria-labelledby="a-title">
+          <div class="a__head">
+            <div>
+              <p class="label a__kicker">About HealthSource</p>
+              <h2 id="a-title">Welcome to HealthSource. <em>The most modern, highest-quality chiropractic care.</em></h2>
+            </div>
+            <p class="a__lead">Our technology-driven rehabilitation approach pinpoints and treats the often-hidden causes of pain and discomfort — with cutting-edge chiropractic services and personalized treatment plans to help you find relief.</p>
+          </div>
+          <ul class="a__features" aria-label="What to expect">
+            <li><span class="ico"><svg><use href="#i-eval"/></svg></span>Comprehensive Evaluations + Personalized Care Plans</li>
+            <li><span class="ico"><svg><use href="#i-xray"/></svg></span>X-Rays + Advanced Therapeutic Services</li>
+            <li><span class="ico"><svg><use href="#i-cal"/></svg></span>Same Day Appointments</li>
+            <li><span class="ico"><svg><use href="#i-ins"/></svg></span>Insurance Accepted</li>
+          </ul>
+          <div class="a__cards">
+            <article class="a__card">
+              <header><span class="a__num">01</span><span class="ico"><svg><use href="#i-care"/></svg></span></header>
+              <h3>Compassionate, quality + personalized care</h3>
+              <p>More than 25,000 patients have rated their experience with HealthSource 5-stars.</p>
+            </article>
+            <article class="a__card">
+              <header><span class="a__num">02</span><span class="ico"><svg><use href="#i-tech"/></svg></span></header>
+              <h3>The most modern therapies for accelerated healing</h3>
+              <p>Scientifically-proven therapies that target the root cause of your pain and help aid in your body’s rehabilitation through advanced methods like Laser Therapy and Spinal Decompression.</p>
+            </article>
+            <article class="a__card">
+              <header><span class="a__num">03</span><span class="ico"><svg><use href="#i-today"/></svg></span></header>
+              <h3>Available to see you today</h3>
+              <p>250+ Licensed Chiropractors at 130+ locations with same-day appointments.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- ================================ OPTION B -->
+        <section class="variant b" data-variant="b" aria-labelledby="b-title" hidden>
+          <div class="b__top">
+            <div>
+              <p class="label">About HealthSource</p>
+              <h2 id="b-title">Welcome to HealthSource — the most modern, <span>highest-quality</span> chiropractic care.</h2>
+            </div>
+            <div>
+              <p class="b__lead">A technology-driven rehabilitation approach to pinpoint and treat the often-hidden causes of pain — with personalized treatment plans to help you find relief.</p>
+            </div>
+          </div>
+          <ol class="b__proof" aria-label="Why patients choose HealthSource">
+            <li>
+              <p class="b__fig">25,000+</p>
+              <h3>Compassionate, quality + personalized care</h3>
+              <p>More than 25,000 patients have rated their experience with HealthSource 5-stars.</p>
+            </li>
+            <li>
+              <p class="b__fig b__fig--words">Laser Therapy + Spinal Decompression</p>
+              <h3>The most modern therapies for accelerated healing</h3>
+              <p>Scientifically-proven therapies that target the root cause of your pain and help aid in your body’s rehabilitation.</p>
+            </li>
+            <li>
+              <p class="b__fig">250+<small>at 130+ locations</small></p>
+              <h3>Available to see you today</h3>
+              <p>Licensed chiropractors with same-day appointments.</p>
+            </li>
+          </ol>
+          <div class="b__rail">
+            <p>What to expect</p>
+            <ul>
+              <li><span class="ico"><svg><use href="#i-eval"/></svg></span>Comprehensive Evaluations + Personalized Care Plans</li>
+              <li><span class="ico"><svg><use href="#i-xray"/></svg></span>X-Rays + Advanced Therapeutic Services</li>
+              <li><span class="ico"><svg><use href="#i-cal"/></svg></span>Same Day Appointments</li>
+              <li><span class="ico"><svg><use href="#i-ins"/></svg></span>Insurance Accepted</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ================================ CURRENT (for comparison) -->
+        <section class="variant cur" data-variant="current" aria-labelledby="cur-title" hidden>
+          <div class="cur__grid">
+            <p class="label">About HealthSource</p>
+            <div>
+              <h2 id="cur-title">Welcome to HealthSource, your destination for the most modern, highest-quality chiropractic care.</h2>
+              <p class="cur__p">With a technology-driven rehabilitation approach to pinpoint and treat the often-hidden causes of pain and discomfort, our team provides you with cutting-edge chiropractic services and personalized treatment plans to help you find relief.</p>
+              <ul class="cur__chips">
+                <li><img src="/media/2024/06/Evaluation.svg" alt="">Comprehensive Evaluations + Personalized Care Plans</li>
+                <li><img src="/media/2024/06/010-x-ray-1.svg" alt="">X-Rays + Advanced Therapeutic Services</li>
+                <li><img src="/media/2024/06/Calendar.svg" alt="">Same Day Appointments</li>
+                <li><img src="/media/2024/06/Medical-1.svg" alt="">Insurance Accepted</li>
+              </ul>
+              <div class="cur__cards">
+                <article class="cur__card"><header><span>01</span><img src="/media/2024/06/Icon.webp" alt=""></header><div><h3>Compassionate, Quality + Personalized Care</h3><p>More than 25,000 patients have rated their experience with HealthSource 5-stars.</p></div></article>
+                <article class="cur__card"><header><span>02</span><img src="/media/2024/06/Icon-1.webp" alt=""></header><div><h3>The Most Modern Therapies For Accelerated Healing</h3><p>Scientifically-proven therapies that target the root cause of your pain and help aid in your body’s rehabilitation through advanced methods like Laser Therapy and Spinal Decompression.</p></div></article>
+                <article class="cur__card"><header><span>03</span><img src="/media/2024/06/Icon-2.webp" alt=""></header><div><h3>Available To See You Today</h3><p>250+ Licensed Chiropractors at 130+ locations with same-day appointments.</p></div></article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- next section: services intro -->
+        <div class="next" aria-hidden="true">
+          <div class="next__grid">
+            <div>
+              <p class="label">Services</p>
+              <h2>Pain Relief With State&#8209;Of&#8209;The&#8209;Art Care</h2>
+            </div>
+            <ol>
+              <li><small>01</small><span>Chiropractic Care</span><i>→</i></li>
+              <li><small>02</small><span>Progressive Rehab® + Functional Exercise</span><i>→</i></li>
+            </ol>
+          </div>
+          <div class="next__fade"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+(() => {
+  const NOTES = {
+    a: "Refined: the same text-led section, tightened. Heading beside the intro, the four services in one crisp row, three calm cards.",
+    b: "Proof-led: the three reasons lead as big, scannable facts. The four services become one compact strip.",
+    current: "Current live section, for comparison.",
+  };
+  const form = document.querySelector(".bar form");
+  const wrap = document.getElementById("wrap");
+  const frame = document.getElementById("frame");
+  const note = document.getElementById("note");
+  const caption = document.getElementById("caption");
+
+  function fit() {
+    if (wrap.dataset.view === "mobile") {
+      wrap.style.height = "";
+      return;
+    }
+    const scale = Math.min(1, wrap.clientWidth / 1440);
+    frame.style.transform = `scale(${scale})`;
+    wrap.style.height = frame.offsetHeight * scale + "px";
+  }
+
+  function apply() {
+    const opt = form.opt.value;
+    const view = form.view.value;
+    document.querySelectorAll(".variant").forEach((v) => (v.hidden = v.dataset.variant !== opt));
+    wrap.dataset.view = view;
+    note.textContent = NOTES[opt];
+    caption.textContent = view === "mobile" ? "Phone · 390px wide (real reflow, not scaled)" : `Desktop · 1440px wide${wrap.clientWidth < 1440 ? " · scaled to fit" : ""}`;
+    history.replaceState(null, "", `#${opt}-${view}`);
+    requestAnimationFrame(fit);
+  }
+
+  function fromHash() {
+    const [o, v] = location.hash.slice(1).split("-");
+    if (["a", "b", "current"].includes(o)) form.opt.value = o;
+    if (["desktop", "mobile"].includes(v)) form.view.value = v;
+  }
+  fromHash();
+  window.addEventListener("hashchange", () => {
+    fromHash();
+    apply();
+  });
+  form.addEventListener("change", apply);
+  new ResizeObserver(fit).observe(wrap);
+  new ResizeObserver(fit).observe(frame);
+  document.fonts.ready.then(fit);
+  apply();
+})();
+</script>
+</body>
+</html>

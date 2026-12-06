@@ -1,0 +1,3940 @@
+{
+  "generatedAt": "2026-12-06T17:06:43.826Z",
+  "pages": [
+    {
+      "path": "/blog/",
+      "source": "https://www.healthsourcechiro.com/blog/",
+      "type": "blog-index",
+      "title": "Healthy Living",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 22,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/chiropractic-care-and-eye-health/",
+      "source": "https://www.healthsourcechiro.com/blog/chiropractic-care-and-eye-health/",
+      "type": "post",
+      "title": "Chiropractic Care and Eye Health",
+      "headings": 1,
+      "paragraphs": 10,
+      "lists": 2,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/hidden-symptoms-what-causes-shoulder-pain/",
+      "source": "https://www.healthsourcechiro.com/blog/hidden-symptoms-what-causes-shoulder-pain/",
+      "type": "post",
+      "title": "Hidden Symptoms: What Causes Shoulder Pain?",
+      "headings": 1,
+      "paragraphs": 14,
+      "lists": 2,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/three-common-headaches-explained-by-healthsource/",
+      "source": "https://www.healthsourcechiro.com/blog/three-common-headaches-explained-by-healthsource/",
+      "type": "post",
+      "title": "Three Common Headaches Explained by HealthSource",
+      "headings": 4,
+      "paragraphs": 9,
+      "lists": 2,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/what-is-vitamin-d/",
+      "source": "https://www.healthsourcechiro.com/blog/what-is-vitamin-d/",
+      "type": "post",
+      "title": "What is Vitamin D?",
+      "headings": 5,
+      "paragraphs": 15,
+      "lists": 5,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/five-functional-exercises-to-strengthen-your-core/",
+      "source": "https://www.healthsourcechiro.com/blog/five-functional-exercises-to-strengthen-your-core/",
+      "type": "post",
+      "title": "Five Exercises to Strengthen Your Core",
+      "headings": 10,
+      "paragraphs": 14,
+      "lists": 2,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/how-to-reduce-inflammation/",
+      "source": "https://www.healthsourcechiro.com/blog/how-to-reduce-inflammation/",
+      "type": "post",
+      "title": "How to Reduce Inflammation",
+      "headings": 2,
+      "paragraphs": 10,
+      "lists": 3,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/the-healing-and-pain-relieving-powers-of-laser-therapy/",
+      "source": "https://www.healthsourcechiro.com/blog/the-healing-and-pain-relieving-powers-of-laser-therapy/",
+      "type": "post",
+      "title": "The Healing and Pain-Relieving Powers of Laser Therapy",
+      "headings": 4,
+      "paragraphs": 14,
+      "lists": 2,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/what-your-age-says-about-the-way-you-sleep/",
+      "source": "https://www.healthsourcechiro.com/blog/what-your-age-says-about-the-way-you-sleep/",
+      "type": "post",
+      "title": "What Your Age Says About the Way You Sleep",
+      "headings": 12,
+      "paragraphs": 28,
+      "lists": 2,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/is-your-gut-health-trying-to-tell-you-something/",
+      "source": "https://www.healthsourcechiro.com/blog/is-your-gut-health-trying-to-tell-you-something/",
+      "type": "post",
+      "title": "Is Your Gut Trying to Tell You Something?",
+      "headings": 5,
+      "paragraphs": 10,
+      "lists": 3,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/why-magnesium-might-be-the-mineral-your-body-is-missing/",
+      "source": "https://www.healthsourcechiro.com/blog/why-magnesium-might-be-the-mineral-your-body-is-missing/",
+      "type": "post",
+      "title": "Why Magnesium Might Be the Mineral Your Body Is Missing",
+      "headings": 6,
+      "paragraphs": 10,
+      "lists": 4,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/wellness-benefits-of-chiropractic-adjustments/",
+      "source": "https://www.healthsourcechiro.com/blog/wellness-benefits-of-chiropractic-adjustments/",
+      "type": "post",
+      "title": "Wellness Benefits of Chiropractic Adjustments",
+      "headings": 10,
+      "paragraphs": 16,
+      "lists": 2,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/benefits-of-omega-3-fish-oil-in-chiropractic-care/",
+      "source": "https://www.healthsourcechiro.com/blog/benefits-of-omega-3-fish-oil-in-chiropractic-care/",
+      "type": "post",
+      "title": "Benefits of Omega-3 Fish Oil in Chiropractic Care",
+      "headings": 6,
+      "paragraphs": 13,
+      "lists": 3,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/can-cold-weather-cause-headaches/",
+      "source": "https://www.healthsourcechiro.com/blog/can-cold-weather-cause-headaches/",
+      "type": "post",
+      "title": "Can Cold Weather Cause Headaches?",
+      "headings": 1,
+      "paragraphs": 10,
+      "lists": 3,
+      "images": 1,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/tech-neck-symptoms-causes-and-treatment/",
+      "source": "https://www.healthsourcechiro.com/blog/tech-neck-symptoms-causes-and-treatment/",
+      "type": "post",
+      "title": "Tech Neck: Symptoms, Causes and Treatment",
+      "headings": 3,
+      "paragraphs": 13,
+      "lists": 5,
+      "images": 1,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/jaw-pain-headaches-and-tmj-disorder/",
+      "source": "https://www.healthsourcechiro.com/blog/jaw-pain-headaches-and-tmj-disorder/",
+      "type": "post",
+      "title": "Jaw Pain, Headaches, and TMJ Disorder",
+      "headings": 5,
+      "paragraphs": 18,
+      "lists": 4,
+      "images": 1,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/workplace-injury-prevention-guide-essential-safety-tips/",
+      "source": "https://www.healthsourcechiro.com/blog/workplace-injury-prevention-guide-essential-safety-tips/",
+      "type": "post",
+      "title": "Workplace Injury Prevention Guide – Essential Safety Tips",
+      "headings": 8,
+      "paragraphs": 21,
+      "lists": 12,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/sleep-better-without-melatonin/",
+      "source": "https://www.healthsourcechiro.com/blog/sleep-better-without-melatonin/",
+      "type": "post",
+      "title": "Sleep Better Without Melatonin",
+      "headings": 15,
+      "paragraphs": 17,
+      "lists": 3,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/how-to-increase-sleep-quality/",
+      "source": "https://www.healthsourcechiro.com/blog/how-to-increase-sleep-quality/",
+      "type": "post",
+      "title": "How to Increase Sleep Quality",
+      "headings": 11,
+      "paragraphs": 16,
+      "lists": 2,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/do-i-have-a-herniated-disc/",
+      "source": "https://www.healthsourcechiro.com/blog/do-i-have-a-herniated-disc/",
+      "type": "post",
+      "title": "Do I Have a Herniated Disc?",
+      "headings": 10,
+      "paragraphs": 22,
+      "lists": 13,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/laser-therapy-for-pain-vs-traditional-treatments/",
+      "source": "https://www.healthsourcechiro.com/blog/laser-therapy-for-pain-vs-traditional-treatments/",
+      "type": "post",
+      "title": "Laser Therapy for Pain vs. Traditional Treatments",
+      "headings": 11,
+      "paragraphs": 21,
+      "lists": 3,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/rethinking-fitness-is-the-10000-steps-a-day-rule-outdated/",
+      "source": "https://www.healthsourcechiro.com/blog/rethinking-fitness-is-the-10000-steps-a-day-rule-outdated/",
+      "type": "post",
+      "title": "Rethinking Fitness: Is the 10,000 Steps a Day Rule Outdated?",
+      "headings": 3,
+      "paragraphs": 9,
+      "lists": 6,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/",
+      "source": "https://www.healthsourcechiro.com/",
+      "type": "home",
+      "title": "Live Life. Pain-Free.",
+      "headings": 18,
+      "paragraphs": 20,
+      "lists": 1,
+      "images": 8,
+      "faqs": 0,
+      "quotes": 8,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/blog/categories/",
+      "source": "https://www.healthsourcechiro.com/blog/categories/",
+      "type": "blog-categories",
+      "title": "Healthy Living Categories",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/",
+      "source": "https://www.healthsourcechiro.com/products/",
+      "type": "products",
+      "title": "Nutritional Supplements + Products",
+      "headings": 50,
+      "paragraphs": 33,
+      "lists": 20,
+      "images": 22,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/find-clinic/",
+      "source": "https://www.healthsourcechiro.com/find-clinic/",
+      "type": "finder",
+      "title": "Find a Clinic",
+      "headings": 31,
+      "paragraphs": 41,
+      "lists": 0,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/about-healthsource/our-process/",
+      "source": "https://www.healthsourcechiro.com/about-healthsource/our-process/",
+      "type": "page",
+      "title": "Our Process",
+      "headings": 20,
+      "paragraphs": 20,
+      "lists": 0,
+      "images": 13,
+      "faqs": 7,
+      "quotes": 7,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/payment-assistance/",
+      "source": "https://www.healthsourcechiro.com/payment-assistance/",
+      "type": "page",
+      "title": "Payment Assistance",
+      "headings": 9,
+      "paragraphs": 9,
+      "lists": 2,
+      "images": 4,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": [
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/schedule-appointment/",
+      "source": "https://www.healthsourcechiro.com/schedule-appointment/",
+      "type": "page",
+      "title": "Schedule Appointment",
+      "headings": 1,
+      "paragraphs": 3,
+      "lists": 0,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/good-faith-estimate/",
+      "source": "https://www.healthsourcechiro.com/good-faith-estimate/",
+      "type": "legal",
+      "title": "Good Faith Estimate",
+      "headings": 0,
+      "paragraphs": 3,
+      "lists": 1,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/accessibility-statement/",
+      "source": "https://www.healthsourcechiro.com/accessibility-statement/",
+      "type": "legal",
+      "title": "Accessibility Statement",
+      "headings": 6,
+      "paragraphs": 13,
+      "lists": 2,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/hipaa-notice/",
+      "source": "https://www.healthsourcechiro.com/hipaa-notice/",
+      "type": "legal",
+      "title": "HIPAA Notice",
+      "headings": 11,
+      "paragraphs": 32,
+      "lists": 6,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/about-healthsource/",
+      "source": "https://www.healthsourcechiro.com/about-healthsource/",
+      "type": "page",
+      "title": "We are HealthSource America’s Chiropractor®",
+      "headings": 6,
+      "paragraphs": 13,
+      "lists": 0,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 4,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/about-healthsource/testimonials/",
+      "source": "https://www.healthsourcechiro.com/about-healthsource/testimonials/",
+      "type": "page",
+      "title": "Testimonials",
+      "headings": 5,
+      "paragraphs": 5,
+      "lists": 0,
+      "images": 1,
+      "faqs": 0,
+      "quotes": 8,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/privacy-policy/",
+      "source": "https://www.healthsourcechiro.com/privacy-policy/",
+      "type": "legal",
+      "title": "Privacy Policy",
+      "headings": 19,
+      "paragraphs": 44,
+      "lists": 43,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/terms-of-use/",
+      "source": "https://www.healthsourcechiro.com/terms-of-use/",
+      "type": "legal",
+      "title": "Terms of Use",
+      "headings": 24,
+      "paragraphs": 74,
+      "lists": 2,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/sitemap/",
+      "source": "https://www.healthsourcechiro.com/sitemap/",
+      "type": "page",
+      "title": "Sitemap",
+      "headings": 2,
+      "paragraphs": 0,
+      "lists": 3,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/",
+      "source": "https://www.healthsourcechiro.com/franchise/",
+      "type": "franchise",
+      "title": "Own the Country’s Best Chiropractic Franchise",
+      "headings": 35,
+      "paragraphs": 40,
+      "lists": 0,
+      "images": 26,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/request-franchise-information/",
+      "source": "https://www.healthsourcechiro.com/franchise/request-franchise-information/",
+      "type": "franchise",
+      "title": "Request Franchise Information",
+      "headings": 6,
+      "paragraphs": 11,
+      "lists": 1,
+      "images": 7,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/next-steps/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/next-steps/",
+      "type": "franchise",
+      "title": "Next Steps",
+      "headings": 12,
+      "paragraphs": 17,
+      "lists": 0,
+      "images": 1,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/blog/interview-dr-chris-tomshack/",
+      "source": "https://www.healthsourcechiro.com/franchise/blog/interview-dr-chris-tomshack/",
+      "type": "franchise-post",
+      "title": "Interview With HealthSource CEO/Founder: Dr. Chris Tomshack",
+      "headings": 11,
+      "paragraphs": 23,
+      "lists": 0,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/blog/interview-dr-maz-nejad/",
+      "source": "https://www.healthsourcechiro.com/franchise/blog/interview-dr-maz-nejad/",
+      "type": "franchise-post",
+      "title": "Interview With Franchise Development Director, Dr. Maz Nejad",
+      "headings": 13,
+      "paragraphs": 18,
+      "lists": 0,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/blog/interview-healthsource-franchise-owner/",
+      "source": "https://www.healthsourcechiro.com/franchise/blog/interview-healthsource-franchise-owner/",
+      "type": "franchise-post",
+      "title": "Interview With HealthSource Franchise Owner: Dr. Stewart Fresh",
+      "headings": 9,
+      "paragraphs": 20,
+      "lists": 0,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/seven-unique-revenue-streams/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/seven-unique-revenue-streams/",
+      "type": "franchise",
+      "title": "Benefit From Seven Unique Revenue Streams",
+      "headings": 13,
+      "paragraphs": 21,
+      "lists": 0,
+      "images": 10,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/blog/",
+      "source": "https://www.healthsourcechiro.com/franchise/blog/",
+      "type": "franchise",
+      "title": "News & Blog",
+      "headings": 4,
+      "paragraphs": 8,
+      "lists": 1,
+      "images": 4,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/what-is-a-healthsource-franchise/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/what-is-a-healthsource-franchise/",
+      "type": "franchise",
+      "title": "HealthSource Chiropractic: A Different Kind of Chiropractic Business Model",
+      "headings": 10,
+      "paragraphs": 28,
+      "lists": 1,
+      "images": 4,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/the-healthsource-story/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/the-healthsource-story/",
+      "type": "franchise",
+      "title": "The HealthSource Story",
+      "headings": 10,
+      "paragraphs": 26,
+      "lists": 1,
+      "images": 6,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/demand-for-chiropractic-health-services/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/demand-for-chiropractic-health-services/",
+      "type": "franchise",
+      "title": "Why Demand for Chiropractic Care Will Continue to Grow",
+      "headings": 12,
+      "paragraphs": 24,
+      "lists": 0,
+      "images": 4,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/franchisee-testimonials/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/franchisee-testimonials/",
+      "type": "franchise",
+      "title": "Franchisee Testimonials",
+      "headings": 6,
+      "paragraphs": 25,
+      "lists": 0,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/healthsource-thriving-in-a-rich-franchisee-culture/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/healthsource-thriving-in-a-rich-franchisee-culture/",
+      "type": "franchise",
+      "title": "Thriving in a Rich Franchisee Culture",
+      "headings": 9,
+      "paragraphs": 24,
+      "lists": 0,
+      "images": 6,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/how-much-does-a-healthsource-chiropractic-franchise-cost/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/how-much-does-a-healthsource-chiropractic-franchise-cost/",
+      "type": "franchise",
+      "title": "How Much Does A Franchise Cost?",
+      "headings": 10,
+      "paragraphs": 19,
+      "lists": 2,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/healthsource-franchise-training-and-support/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/healthsource-franchise-training-and-support/",
+      "type": "franchise",
+      "title": "Franchise Training and Support",
+      "headings": 11,
+      "paragraphs": 21,
+      "lists": 1,
+      "images": 6,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/healthsource-faqs/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/healthsource-faqs/",
+      "type": "franchise",
+      "title": "HealthSource Chiropractic Franchise FAQs",
+      "headings": 4,
+      "paragraphs": 11,
+      "lists": 0,
+      "images": 1,
+      "faqs": 13,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/franchise/research/meet-the-healthsource-franchise-team/",
+      "source": "https://www.healthsourcechiro.com/franchise/research/meet-the-healthsource-franchise-team/",
+      "type": "franchise",
+      "title": "Meet the HealthSource Franchise Team",
+      "headings": 18,
+      "paragraphs": 33,
+      "lists": 0,
+      "images": 22,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/location/bismarck/",
+      "source": "https://www.healthsourcechiro.com/location/bismarck/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 3,
+      "images": 18,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/littleton/",
+      "source": "https://www.healthsourcechiro.com/location/littleton/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 18,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/st-paul/",
+      "source": "https://www.healthsourcechiro.com/location/st-paul/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 20,
+      "paragraphs": 30,
+      "lists": 2,
+      "images": 15,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/burnsville/",
+      "source": "https://www.healthsourcechiro.com/location/burnsville/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 21,
+      "paragraphs": 32,
+      "lists": 2,
+      "images": 15,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/casper/",
+      "source": "https://www.healthsourcechiro.com/location/casper/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 18,
+      "paragraphs": 26,
+      "lists": 2,
+      "images": 13,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/chaska/",
+      "source": "https://www.healthsourcechiro.com/location/chaska/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 18,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/delano/",
+      "source": "https://www.healthsourcechiro.com/location/delano/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 21,
+      "paragraphs": 34,
+      "lists": 2,
+      "images": 20,
+      "faqs": 4,
+      "quotes": 8,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/foley/",
+      "source": "https://www.healthsourcechiro.com/location/foley/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 17,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/goose-creek/",
+      "source": "https://www.healthsourcechiro.com/location/goose-creek/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 18,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/laporte/",
+      "source": "https://www.healthsourcechiro.com/location/laporte/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 20,
+      "paragraphs": 31,
+      "lists": 1,
+      "images": 15,
+      "faqs": 2,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/medina/",
+      "source": "https://www.healthsourcechiro.com/location/medina/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 36,
+      "lists": 4,
+      "images": 17,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/minnetonka/",
+      "source": "https://www.healthsourcechiro.com/location/minnetonka/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 3,
+      "images": 18,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/north-penn/",
+      "source": "https://www.healthsourcechiro.com/location/north-penn/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 17,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/richfield-woodlake/",
+      "source": "https://www.healthsourcechiro.com/location/richfield-woodlake/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 33,
+      "lists": 4,
+      "images": 11,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/sicklerville/",
+      "source": "https://www.healthsourcechiro.com/location/sicklerville/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 19,
+      "paragraphs": 27,
+      "lists": 1,
+      "images": 15,
+      "faqs": 10,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/watertown/",
+      "source": "https://www.healthsourcechiro.com/location/watertown/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 39,
+      "lists": 3,
+      "images": 23,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/wellsburg/",
+      "source": "https://www.healthsourcechiro.com/location/wellsburg/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 40,
+      "lists": 2,
+      "images": 20,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/west-columbia/",
+      "source": "https://www.healthsourcechiro.com/location/west-columbia/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 37,
+      "lists": 3,
+      "images": 18,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/west-houston/",
+      "source": "https://www.healthsourcechiro.com/location/west-houston/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 21,
+      "paragraphs": 30,
+      "lists": 3,
+      "images": 15,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/clemmons/",
+      "source": "https://www.healthsourcechiro.com/location/clemmons/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 19,
+      "paragraphs": 27,
+      "lists": 2,
+      "images": 15,
+      "faqs": 2,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/northeast-columbia/",
+      "source": "https://www.healthsourcechiro.com/location/northeast-columbia/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 38,
+      "lists": 4,
+      "images": 19,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/lake-city/",
+      "source": "https://www.healthsourcechiro.com/location/lake-city/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 34,
+      "lists": 3,
+      "images": 17,
+      "faqs": 4,
+      "quotes": 8,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/brookings/",
+      "source": "https://www.healthsourcechiro.com/location/brookings/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 21,
+      "paragraphs": 33,
+      "lists": 3,
+      "images": 18,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/aurora/",
+      "source": "https://www.healthsourcechiro.com/location/aurora/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 20,
+      "paragraphs": 30,
+      "lists": 2,
+      "images": 15,
+      "faqs": 6,
+      "quotes": 9,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/lakeville/",
+      "source": "https://www.healthsourcechiro.com/location/lakeville/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 38,
+      "lists": 3,
+      "images": 19,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/washington/",
+      "source": "https://www.healthsourcechiro.com/location/washington/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 40,
+      "lists": 2,
+      "images": 20,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/spearfish/",
+      "source": "https://www.healthsourcechiro.com/location/spearfish/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 38,
+      "lists": 2,
+      "images": 18,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/prior-lake/",
+      "source": "https://www.healthsourcechiro.com/location/prior-lake/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 17,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/champlin/",
+      "source": "https://www.healthsourcechiro.com/location/champlin/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 21,
+      "paragraphs": 34,
+      "lists": 3,
+      "images": 18,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/pittsburgh/",
+      "source": "https://www.healthsourcechiro.com/location/pittsburgh/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 38,
+      "lists": 2,
+      "images": 19,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/highland/",
+      "source": "https://www.healthsourcechiro.com/location/highland/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 19,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/hampton-cove/",
+      "source": "https://www.healthsourcechiro.com/location/hampton-cove/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 17,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/rapid-city/",
+      "source": "https://www.healthsourcechiro.com/location/rapid-city/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 38,
+      "lists": 4,
+      "images": 18,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/anaheim/",
+      "source": "https://www.healthsourcechiro.com/location/anaheim/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 28,
+      "paragraphs": 44,
+      "lists": 3,
+      "images": 31,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/pleasanton/",
+      "source": "https://www.healthsourcechiro.com/location/pleasanton/",
+      "type": "clinic",
+      "title": "Coming Soon",
+      "headings": 1,
+      "paragraphs": 1,
+      "lists": 0,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/location/harvest/",
+      "source": "https://www.healthsourcechiro.com/location/harvest/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 40,
+      "lists": 3,
+      "images": 19,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/denver-dtc/",
+      "source": "https://www.healthsourcechiro.com/location/denver-dtc/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 3,
+      "images": 21,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/creekside/",
+      "source": "https://www.healthsourcechiro.com/location/creekside/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 34,
+      "lists": 3,
+      "images": 16,
+      "faqs": 6,
+      "quotes": 20,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/hermosa-beach/",
+      "source": "https://www.healthsourcechiro.com/location/hermosa-beach/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 38,
+      "lists": 2,
+      "images": 19,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/ladera-ranch/",
+      "source": "https://www.healthsourcechiro.com/location/ladera-ranch/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 33,
+      "lists": 4,
+      "images": 18,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/rock-hill/",
+      "source": "https://www.healthsourcechiro.com/location/rock-hill/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 34,
+      "lists": 3,
+      "images": 19,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/cumming/",
+      "source": "https://www.healthsourcechiro.com/location/cumming/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 38,
+      "lists": 4,
+      "images": 18,
+      "faqs": 2,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/chapel-hill/",
+      "source": "https://www.healthsourcechiro.com/location/chapel-hill/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 36,
+      "lists": 3,
+      "images": 17,
+      "faqs": 5,
+      "quotes": 11,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/chanhassen/",
+      "source": "https://www.healthsourcechiro.com/location/chanhassen/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 38,
+      "lists": 5,
+      "images": 19,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/woodbridge/",
+      "source": "https://www.healthsourcechiro.com/location/woodbridge/",
+      "type": "clinic",
+      "title": "Coming Soon",
+      "headings": 1,
+      "paragraphs": 1,
+      "lists": 0,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/location/ashburn/",
+      "source": "https://www.healthsourcechiro.com/location/ashburn/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 17,
+      "faqs": 7,
+      "quotes": 19,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/lake-oswego/",
+      "source": "https://www.healthsourcechiro.com/location/lake-oswego/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 36,
+      "lists": 3,
+      "images": 23,
+      "faqs": 6,
+      "quotes": 15,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/asheboro/",
+      "source": "https://www.healthsourcechiro.com/location/asheboro/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 21,
+      "paragraphs": 31,
+      "lists": 2,
+      "images": 15,
+      "faqs": 2,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/atlanta/",
+      "source": "https://www.healthsourcechiro.com/location/atlanta/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 16,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/milton/",
+      "source": "https://www.healthsourcechiro.com/location/milton/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 21,
+      "paragraphs": 31,
+      "lists": 1,
+      "images": 15,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/southwest-lubbock/",
+      "source": "https://www.healthsourcechiro.com/location/southwest-lubbock/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 24,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/florence/",
+      "source": "https://www.healthsourcechiro.com/location/florence/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 43,
+      "lists": 2,
+      "images": 21,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/muscle-shoals/",
+      "source": "https://www.healthsourcechiro.com/location/muscle-shoals/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 37,
+      "lists": 2,
+      "images": 19,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/henderson-green-valley/",
+      "source": "https://www.healthsourcechiro.com/location/henderson-green-valley/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 32,
+      "lists": 3,
+      "images": 16,
+      "faqs": 10,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/mankato/",
+      "source": "https://www.healthsourcechiro.com/location/mankato/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 23,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/elk-river/",
+      "source": "https://www.healthsourcechiro.com/location/elk-river/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 29,
+      "paragraphs": 41,
+      "lists": 4,
+      "images": 24,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/decatur/",
+      "source": "https://www.healthsourcechiro.com/location/decatur/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 28,
+      "paragraphs": 43,
+      "lists": 2,
+      "images": 37,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/valrico/",
+      "source": "https://www.healthsourcechiro.com/location/valrico/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 33,
+      "lists": 2,
+      "images": 17,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/marlboro/",
+      "source": "https://www.healthsourcechiro.com/location/marlboro/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 16,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/riverton/",
+      "source": "https://www.healthsourcechiro.com/location/riverton/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 41,
+      "lists": 2,
+      "images": 23,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/renton/",
+      "source": "https://www.healthsourcechiro.com/location/renton/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 33,
+      "lists": 2,
+      "images": 15,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/crofton/",
+      "source": "https://www.healthsourcechiro.com/location/crofton/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 17,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/nederland/",
+      "source": "https://www.healthsourcechiro.com/location/nederland/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 37,
+      "lists": 4,
+      "images": 22,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/butte/",
+      "source": "https://www.healthsourcechiro.com/location/butte/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 36,
+      "lists": 3,
+      "images": 17,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/lewisville/",
+      "source": "https://www.healthsourcechiro.com/location/lewisville/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 26,
+      "paragraphs": 38,
+      "lists": 4,
+      "images": 22,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/concord/",
+      "source": "https://www.healthsourcechiro.com/location/concord/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 21,
+      "paragraphs": 33,
+      "lists": 1,
+      "images": 16,
+      "faqs": 8,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/north-mansfield/",
+      "source": "https://www.healthsourcechiro.com/location/north-mansfield/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 16,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/pearland/",
+      "source": "https://www.healthsourcechiro.com/location/pearland/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 31,
+      "lists": 3,
+      "images": 16,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/west-des-moines/",
+      "source": "https://www.healthsourcechiro.com/location/west-des-moines/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 15,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/missoula/",
+      "source": "https://www.healthsourcechiro.com/location/missoula/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 18,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/marshall/",
+      "source": "https://www.healthsourcechiro.com/location/marshall/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 41,
+      "lists": 2,
+      "images": 27,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/arlington-matlock/",
+      "source": "https://www.healthsourcechiro.com/location/arlington-matlock/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 28,
+      "paragraphs": 39,
+      "lists": 3,
+      "images": 19,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/athens/",
+      "source": "https://www.healthsourcechiro.com/location/athens/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 40,
+      "lists": 4,
+      "images": 19,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/south-bradenton/",
+      "source": "https://www.healthsourcechiro.com/location/south-bradenton/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 31,
+      "lists": 1,
+      "images": 25,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/doral/",
+      "source": "https://www.healthsourcechiro.com/location/doral/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 18,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/north-fargo/",
+      "source": "https://www.healthsourcechiro.com/location/north-fargo/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 32,
+      "paragraphs": 54,
+      "lists": 15,
+      "images": 28,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/hartselle/",
+      "source": "https://www.healthsourcechiro.com/location/hartselle/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 33,
+      "lists": 2,
+      "images": 16,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/frisco/",
+      "source": "https://www.healthsourcechiro.com/location/frisco/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 16,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/covington/",
+      "source": "https://www.healthsourcechiro.com/location/covington/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 26,
+      "paragraphs": 38,
+      "lists": 2,
+      "images": 20,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/mandeville/",
+      "source": "https://www.healthsourcechiro.com/location/mandeville/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 38,
+      "lists": 2,
+      "images": 21,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/new-prague/",
+      "source": "https://www.healthsourcechiro.com/location/new-prague/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 37,
+      "lists": 1,
+      "images": 18,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/thousand-oaks/",
+      "source": "https://www.healthsourcechiro.com/location/thousand-oaks/",
+      "type": "clinic",
+      "title": "Coming Soon",
+      "headings": 1,
+      "paragraphs": 1,
+      "lists": 0,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/location/meridian/",
+      "source": "https://www.healthsourcechiro.com/location/meridian/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 41,
+      "lists": 3,
+      "images": 27,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/plainfield/",
+      "source": "https://www.healthsourcechiro.com/location/plainfield/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 26,
+      "paragraphs": 39,
+      "lists": 4,
+      "images": 17,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/federal-way/",
+      "source": "https://www.healthsourcechiro.com/location/federal-way/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 38,
+      "lists": 3,
+      "images": 23,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/strongsville/",
+      "source": "https://www.healthsourcechiro.com/location/strongsville/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 26,
+      "paragraphs": 37,
+      "lists": 3,
+      "images": 18,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/fairlawn/",
+      "source": "https://www.healthsourcechiro.com/location/fairlawn/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 26,
+      "paragraphs": 39,
+      "lists": 7,
+      "images": 22,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/sioux-falls-south/",
+      "source": "https://www.healthsourcechiro.com/location/sioux-falls-south/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 43,
+      "lists": 6,
+      "images": 22,
+      "faqs": 4,
+      "quotes": 20,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/ballwin/",
+      "source": "https://www.healthsourcechiro.com/location/ballwin/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 38,
+      "lists": 2,
+      "images": 19,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/mira-loma/",
+      "source": "https://www.healthsourcechiro.com/location/mira-loma/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 36,
+      "lists": 3,
+      "images": 17,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/spanish-fort/",
+      "source": "https://www.healthsourcechiro.com/location/spanish-fort/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 33,
+      "lists": 3,
+      "images": 22,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/indian-land/",
+      "source": "https://www.healthsourcechiro.com/location/indian-land/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 25,
+      "faqs": 2,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/brentwood/",
+      "source": "https://www.healthsourcechiro.com/location/brentwood/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 20,
+      "paragraphs": 30,
+      "lists": 1,
+      "images": 21,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/bothell/",
+      "source": "https://www.healthsourcechiro.com/location/bothell/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 33,
+      "lists": 3,
+      "images": 16,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/clive/",
+      "source": "https://www.healthsourcechiro.com/location/clive/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 33,
+      "lists": 2,
+      "images": 16,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/harpers-preserve/",
+      "source": "https://www.healthsourcechiro.com/location/harpers-preserve/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 18,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/atascocita/",
+      "source": "https://www.healthsourcechiro.com/location/atascocita/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 17,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/troy/",
+      "source": "https://www.healthsourcechiro.com/location/troy/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 29,
+      "paragraphs": 45,
+      "lists": 6,
+      "images": 25,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/east-petersburg/",
+      "source": "https://www.healthsourcechiro.com/location/east-petersburg/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 16,
+      "faqs": 7,
+      "quotes": 16,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/cary/",
+      "source": "https://www.healthsourcechiro.com/location/cary/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 38,
+      "lists": 4,
+      "images": 18,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/baraboo/",
+      "source": "https://www.healthsourcechiro.com/location/baraboo/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 29,
+      "paragraphs": 45,
+      "lists": 5,
+      "images": 26,
+      "faqs": 8,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/hermitage/",
+      "source": "https://www.healthsourcechiro.com/location/hermitage/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 33,
+      "lists": 3,
+      "images": 21,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/clayton/",
+      "source": "https://www.healthsourcechiro.com/location/clayton/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 36,
+      "lists": 3,
+      "images": 16,
+      "faqs": 8,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/chicago-wicker-park/",
+      "source": "https://www.healthsourcechiro.com/location/chicago-wicker-park/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 40,
+      "lists": 4,
+      "images": 24,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/downtown-mokena/",
+      "source": "https://www.healthsourcechiro.com/location/downtown-mokena/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 30,
+      "paragraphs": 46,
+      "lists": 5,
+      "images": 29,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/sienna/",
+      "source": "https://www.healthsourcechiro.com/location/sienna/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 17,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/eden-prairie/",
+      "source": "https://www.healthsourcechiro.com/location/eden-prairie/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 41,
+      "lists": 5,
+      "images": 21,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/st-cloud/",
+      "source": "https://www.healthsourcechiro.com/location/st-cloud/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 22,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 17,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/pace/",
+      "source": "https://www.healthsourcechiro.com/location/pace/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 36,
+      "lists": 7,
+      "images": 25,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/pensacola/",
+      "source": "https://www.healthsourcechiro.com/location/pensacola/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 35,
+      "lists": 6,
+      "images": 26,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/north-milton/",
+      "source": "https://www.healthsourcechiro.com/location/north-milton/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 35,
+      "lists": 5,
+      "images": 29,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/albertville/",
+      "source": "https://www.healthsourcechiro.com/location/albertville/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 39,
+      "lists": 3,
+      "images": 23,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/boardman/",
+      "source": "https://www.healthsourcechiro.com/location/boardman/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 39,
+      "lists": 2,
+      "images": 21,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/clarksville/",
+      "source": "https://www.healthsourcechiro.com/location/clarksville/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 15,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/manassas/",
+      "source": "https://www.healthsourcechiro.com/location/manassas/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 37,
+      "lists": 3,
+      "images": 17,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/rocky-river/",
+      "source": "https://www.healthsourcechiro.com/location/rocky-river/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 43,
+      "lists": 2,
+      "images": 28,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/duluth/",
+      "source": "https://www.healthsourcechiro.com/location/duluth/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 28,
+      "paragraphs": 44,
+      "lists": 3,
+      "images": 23,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/exton/",
+      "source": "https://www.healthsourcechiro.com/location/exton/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 16,
+      "faqs": 6,
+      "quotes": 20,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/naperville/",
+      "source": "https://www.healthsourcechiro.com/location/naperville/",
+      "type": "clinic",
+      "title": "Coming Soon",
+      "headings": 1,
+      "paragraphs": 1,
+      "lists": 0,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/location/roseland/",
+      "source": "https://www.healthsourcechiro.com/location/roseland/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 17,
+      "faqs": 2,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/oviedo/",
+      "source": "https://www.healthsourcechiro.com/location/oviedo/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 19,
+      "paragraphs": 29,
+      "lists": 1,
+      "images": 16,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/south-round-rock/",
+      "source": "https://www.healthsourcechiro.com/location/south-round-rock/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 19,
+      "paragraphs": 29,
+      "lists": 1,
+      "images": 22,
+      "faqs": 5,
+      "quotes": 4,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/st-peters/",
+      "source": "https://www.healthsourcechiro.com/location/st-peters/",
+      "type": "clinic",
+      "title": "Coming Soon",
+      "headings": 1,
+      "paragraphs": 1,
+      "lists": 0,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/location/buffalo/",
+      "source": "https://www.healthsourcechiro.com/location/buffalo/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 42,
+      "lists": 4,
+      "images": 26,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/franklin/",
+      "source": "https://www.healthsourcechiro.com/location/franklin/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 17,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/murfreesboro/",
+      "source": "https://www.healthsourcechiro.com/location/murfreesboro/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 21,
+      "faqs": 2,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/plymouth/",
+      "source": "https://www.healthsourcechiro.com/location/plymouth/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 26,
+      "paragraphs": 38,
+      "lists": 3,
+      "images": 20,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/southwest-fort-worth/",
+      "source": "https://www.healthsourcechiro.com/location/southwest-fort-worth/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 33,
+      "paragraphs": 54,
+      "lists": 6,
+      "images": 37,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/burleson/",
+      "source": "https://www.healthsourcechiro.com/location/burleson/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 23,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/huntsville-the-rocket-city/",
+      "source": "https://www.healthsourcechiro.com/location/huntsville-the-rocket-city/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 26,
+      "paragraphs": 38,
+      "lists": 4,
+      "images": 23,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/huntsville-providence/",
+      "source": "https://www.healthsourcechiro.com/location/huntsville-providence/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 28,
+      "paragraphs": 45,
+      "lists": 4,
+      "images": 23,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/county-line-road/",
+      "source": "https://www.healthsourcechiro.com/location/county-line-road/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 26,
+      "faqs": 6,
+      "quotes": 18,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/madison-hughes-road/",
+      "source": "https://www.healthsourcechiro.com/location/madison-hughes-road/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 27,
+      "paragraphs": 39,
+      "lists": 2,
+      "images": 21,
+      "faqs": 3,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/nine-mile/",
+      "source": "https://www.healthsourcechiro.com/location/nine-mile/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 36,
+      "lists": 4,
+      "images": 27,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/downtown-pensacola/",
+      "source": "https://www.healthsourcechiro.com/location/downtown-pensacola/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 28,
+      "paragraphs": 39,
+      "lists": 4,
+      "images": 15,
+      "faqs": 7,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/avon/",
+      "source": "https://www.healthsourcechiro.com/location/avon/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 36,
+      "lists": 2,
+      "images": 18,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/meridianville/",
+      "source": "https://www.healthsourcechiro.com/location/meridianville/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 23,
+      "paragraphs": 35,
+      "lists": 2,
+      "images": 19,
+      "faqs": 9,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/cypress/",
+      "source": "https://www.healthsourcechiro.com/location/cypress/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 35,
+      "lists": 3,
+      "images": 16,
+      "faqs": 7,
+      "quotes": 9,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/rogers/",
+      "source": "https://www.healthsourcechiro.com/location/rogers/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 37,
+      "lists": 4,
+      "images": 19,
+      "faqs": 6,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/huntsville-merchants-walk/",
+      "source": "https://www.healthsourcechiro.com/location/huntsville-merchants-walk/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 25,
+      "paragraphs": 37,
+      "lists": 4,
+      "images": 18,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/lebanon/",
+      "source": "https://www.healthsourcechiro.com/location/lebanon/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 29,
+      "paragraphs": 45,
+      "lists": 3,
+      "images": 24,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/champaign/",
+      "source": "https://www.healthsourcechiro.com/location/champaign/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 24,
+      "paragraphs": 39,
+      "lists": 3,
+      "images": 18,
+      "faqs": 4,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/greensboro/",
+      "source": "https://www.healthsourcechiro.com/location/greensboro/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 26,
+      "paragraphs": 37,
+      "lists": 2,
+      "images": 28,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/location/pasco/",
+      "source": "https://www.healthsourcechiro.com/location/pasco/",
+      "type": "clinic",
+      "title": "Live Life. Pain-Free.",
+      "headings": 30,
+      "paragraphs": 45,
+      "lists": 3,
+      "images": 22,
+      "faqs": 5,
+      "quotes": 21,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready To Live Life Pain-Free?"
+      ]
+    },
+    {
+      "path": "/pain-injuries/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/",
+      "type": "condition-index",
+      "title": "Pain/Injuries",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 16,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/pain-injuries/injuries/workplace-injury/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/injuries/workplace-injury/",
+      "type": "condition",
+      "title": "Chiropractic Care for Workplace Injuries",
+      "headings": 6,
+      "paragraphs": 8,
+      "lists": 2,
+      "images": 5,
+      "faqs": 3,
+      "quotes": 5,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/injuries/sports-injury/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/injuries/sports-injury/",
+      "type": "condition",
+      "title": "Chiropractic Care for Sports Injuries",
+      "headings": 6,
+      "paragraphs": 8,
+      "lists": 2,
+      "images": 6,
+      "faqs": 3,
+      "quotes": 6,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/injuries/auto-injury/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/injuries/auto-injury/",
+      "type": "condition",
+      "title": "Chiropractic Care for Car + Auto Accident Injuries",
+      "headings": 6,
+      "paragraphs": 6,
+      "lists": 2,
+      "images": 1,
+      "faqs": 4,
+      "quotes": 4,
+      "sharedSectionsOmitted": [
+        "Ready To Live Life Pain-Free?",
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/lower-upper-extremity-pain/hip-knee-pain/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/hip-knee-pain/",
+      "type": "condition",
+      "title": "Chiropractic Care for Hip + Knee Pain",
+      "headings": 7,
+      "paragraphs": 7,
+      "lists": 2,
+      "images": 5,
+      "faqs": 3,
+      "quotes": 5,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/lower-upper-extremity-pain/shoulder-arm-pain/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/shoulder-arm-pain/",
+      "type": "condition",
+      "title": "Chiropractic Care for Shoulder + Arm Pain",
+      "headings": 5,
+      "paragraphs": 8,
+      "lists": 2,
+      "images": 5,
+      "faqs": 4,
+      "quotes": 6,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/lower-upper-extremity-pain/foot-ankle-pain/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/foot-ankle-pain/",
+      "type": "condition",
+      "title": "Chiropractic Care for Foot + Ankle Pain",
+      "headings": 6,
+      "paragraphs": 8,
+      "lists": 2,
+      "images": 5,
+      "faqs": 4,
+      "quotes": 5,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/injuries/personal-injury/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/injuries/personal-injury/",
+      "type": "condition",
+      "title": "Chiropractic Care for Personal Injuries",
+      "headings": 7,
+      "paragraphs": 7,
+      "lists": 2,
+      "images": 4,
+      "faqs": 4,
+      "quotes": 4,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/spinal-pain/back-pain/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/back-pain/",
+      "type": "condition",
+      "title": "Chiropractic Care for Back Pain",
+      "headings": 5,
+      "paragraphs": 7,
+      "lists": 2,
+      "images": 4,
+      "faqs": 3,
+      "quotes": 4,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready to Live Life, Pain-Free?"
+      ]
+    },
+    {
+      "path": "/pain-injuries/spinal-pain/sciatica/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/sciatica/",
+      "type": "condition",
+      "title": "Chiropractic Care for Sciatica",
+      "headings": 5,
+      "paragraphs": 6,
+      "lists": 2,
+      "images": 6,
+      "faqs": 3,
+      "quotes": 6,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/lower-upper-extremity-pain/carpal-tunnel/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/carpal-tunnel/",
+      "type": "condition",
+      "title": "Chiropractic Care for Carpal Tunnel",
+      "headings": 8,
+      "paragraphs": 6,
+      "lists": 2,
+      "images": 4,
+      "faqs": 8,
+      "quotes": 6,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/spinal-pain/headaches-migraines/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/headaches-migraines/",
+      "type": "condition",
+      "title": "Chiropractic Care for Headaches + Migraines",
+      "headings": 6,
+      "paragraphs": 8,
+      "lists": 2,
+      "images": 5,
+      "faqs": 2,
+      "quotes": 7,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/pain-injuries-lower-upper-extremity-pain-tennis-golfers-elbow/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/pain-injuries-lower-upper-extremity-pain-tennis-golfers-elbow/",
+      "type": "condition",
+      "title": "Chiropractic Care for Tennis Elbow and Golfer’s Elbow",
+      "headings": 7,
+      "paragraphs": 8,
+      "lists": 2,
+      "images": 6,
+      "faqs": 5,
+      "quotes": 7,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/lower-upper-extremity-pain/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/lower-upper-extremity-pain/",
+      "type": "condition",
+      "title": "Lower + Upper Extremity Pain",
+      "headings": 8,
+      "paragraphs": 6,
+      "lists": 2,
+      "images": 5,
+      "faqs": 2,
+      "quotes": 3,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready to Live Life, Pain-Free?"
+      ]
+    },
+    {
+      "path": "/pain-injuries/pain-injuries-injuries-repetitive-stress-injuries/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/pain-injuries-injuries-repetitive-stress-injuries/",
+      "type": "condition",
+      "title": "Chiropractic Care for Repetitive Stress Injuries",
+      "headings": 6,
+      "paragraphs": 8,
+      "lists": 2,
+      "images": 8,
+      "faqs": 4,
+      "quotes": 6,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/injuries/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/injuries/",
+      "type": "condition",
+      "title": "Chiropractic Treatments for Injuries",
+      "headings": 6,
+      "paragraphs": 8,
+      "lists": 2,
+      "images": 6,
+      "faqs": 5,
+      "quotes": 3,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/spinal-pain/neck-pain/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/neck-pain/",
+      "type": "condition",
+      "title": "Chiropractic Care for Neck Pain",
+      "headings": 6,
+      "paragraphs": 7,
+      "lists": 2,
+      "images": 5,
+      "faqs": 6,
+      "quotes": 6,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource"
+      ]
+    },
+    {
+      "path": "/pain-injuries/spinal-pain/",
+      "source": "https://www.healthsourcechiro.com/pain-injuries/spinal-pain/",
+      "type": "condition",
+      "title": "Spinal Pain + Spine-Related Injuries",
+      "headings": 7,
+      "paragraphs": 7,
+      "lists": 2,
+      "images": 5,
+      "faqs": 4,
+      "quotes": 3,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready to Live Life, Pain-Free?"
+      ]
+    },
+    {
+      "path": "/service/",
+      "source": "https://www.healthsourcechiro.com/service/",
+      "type": "service-index",
+      "title": "Find a Clinic",
+      "headings": 31,
+      "paragraphs": 41,
+      "lists": 0,
+      "images": 0,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/service/chiropractic-care/",
+      "source": "https://www.healthsourcechiro.com/service/chiropractic-care/",
+      "type": "service",
+      "title": "Chiropractic Care",
+      "headings": 15,
+      "paragraphs": 15,
+      "lists": 6,
+      "images": 16,
+      "faqs": 4,
+      "quotes": 6,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready to Live Life Pain-Free?",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/school-physicals/",
+      "source": "https://www.healthsourcechiro.com/service/school-physicals/",
+      "type": "service",
+      "title": "School Physicals",
+      "headings": 18,
+      "paragraphs": 18,
+      "lists": 6,
+      "images": 13,
+      "faqs": 6,
+      "quotes": 1,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/dot-physicals/",
+      "source": "https://www.healthsourcechiro.com/service/dot-physicals/",
+      "type": "service",
+      "title": "DOT Physicals",
+      "headings": 16,
+      "paragraphs": 15,
+      "lists": 5,
+      "images": 12,
+      "faqs": 5,
+      "quotes": 7,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/wellness-club/",
+      "source": "https://www.healthsourcechiro.com/service/wellness-club/",
+      "type": "service",
+      "title": "Wellness Club",
+      "headings": 17,
+      "paragraphs": 18,
+      "lists": 5,
+      "images": 18,
+      "faqs": 3,
+      "quotes": 10,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/prenatal-pediatric-care/",
+      "source": "https://www.healthsourcechiro.com/service/prenatal-pediatric-care/",
+      "type": "service",
+      "title": "Prenatal + Pediatric Care",
+      "headings": 22,
+      "paragraphs": 18,
+      "lists": 7,
+      "images": 17,
+      "faqs": 4,
+      "quotes": 9,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/orthotic-care/",
+      "source": "https://www.healthsourcechiro.com/service/orthotic-care/",
+      "type": "service",
+      "title": "Orthotic Care",
+      "headings": 18,
+      "paragraphs": 18,
+      "lists": 6,
+      "images": 14,
+      "faqs": 3,
+      "quotes": 5,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/acupuncture/",
+      "source": "https://www.healthsourcechiro.com/service/acupuncture/",
+      "type": "service",
+      "title": "Acupuncture",
+      "headings": 16,
+      "paragraphs": 17,
+      "lists": 6,
+      "images": 14,
+      "faqs": 4,
+      "quotes": 5,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/nutrition-products/",
+      "source": "https://www.healthsourcechiro.com/service/nutrition-products/",
+      "type": "service",
+      "title": "Nutritional Counseling",
+      "headings": 19,
+      "paragraphs": 23,
+      "lists": 7,
+      "images": 15,
+      "faqs": 3,
+      "quotes": 4,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/dry-needling/",
+      "source": "https://www.healthsourcechiro.com/service/dry-needling/",
+      "type": "service",
+      "title": "Dry Needling",
+      "headings": 16,
+      "paragraphs": 16,
+      "lists": 7,
+      "images": 14,
+      "faqs": 4,
+      "quotes": 4,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/sleep-optimization/",
+      "source": "https://www.healthsourcechiro.com/service/sleep-optimization/",
+      "type": "service",
+      "title": "Sleep Optimization",
+      "headings": 22,
+      "paragraphs": 17,
+      "lists": 8,
+      "images": 19,
+      "faqs": 8,
+      "quotes": 5,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/massage/",
+      "source": "https://www.healthsourcechiro.com/service/massage/",
+      "type": "service",
+      "title": "Chiropractic Massage",
+      "headings": 19,
+      "paragraphs": 21,
+      "lists": 8,
+      "images": 15,
+      "faqs": 3,
+      "quotes": 6,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/laser-therapy/",
+      "source": "https://www.healthsourcechiro.com/service/laser-therapy/",
+      "type": "service",
+      "title": "Laser Therapy",
+      "headings": 17,
+      "paragraphs": 15,
+      "lists": 7,
+      "images": 15,
+      "faqs": 5,
+      "quotes": 8,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Let Us Help You Get Back to Living Pain-Free",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/spinal-decompression/",
+      "source": "https://www.healthsourcechiro.com/service/spinal-decompression/",
+      "type": "service",
+      "title": "Spinal Decompression",
+      "headings": 16,
+      "paragraphs": 16,
+      "lists": 7,
+      "images": 15,
+      "faqs": 4,
+      "quotes": 7,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Ready to Live Life, Pain-Free?",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/kinesiology-taping/",
+      "source": "https://www.healthsourcechiro.com/service/kinesiology-taping/",
+      "type": "service",
+      "title": "Kinesiology Taping",
+      "headings": 21,
+      "paragraphs": 17,
+      "lists": 8,
+      "images": 15,
+      "faqs": 4,
+      "quotes": 3,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/neuropathy-therapy/",
+      "source": "https://www.healthsourcechiro.com/service/neuropathy-therapy/",
+      "type": "service",
+      "title": "Neuropathy Therapy",
+      "headings": 22,
+      "paragraphs": 17,
+      "lists": 7,
+      "images": 14,
+      "faqs": 5,
+      "quotes": 6,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/sports-therapy/",
+      "source": "https://www.healthsourcechiro.com/service/sports-therapy/",
+      "type": "service",
+      "title": "Sports Therapy",
+      "headings": 21,
+      "paragraphs": 14,
+      "lists": 7,
+      "images": 14,
+      "faqs": 2,
+      "quotes": 9,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/progressive-rehab-functional-exercise/",
+      "source": "https://www.healthsourcechiro.com/service/progressive-rehab-functional-exercise/",
+      "type": "service",
+      "title": "Progressive Rehab® + Functional Exercise",
+      "headings": 20,
+      "paragraphs": 20,
+      "lists": 7,
+      "images": 16,
+      "faqs": 4,
+      "quotes": 7,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Let Us Help You Get Back to Living Pain-Free",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/cupping/",
+      "source": "https://www.healthsourcechiro.com/service/cupping/",
+      "type": "service",
+      "title": "Cupping Therapy",
+      "headings": 18,
+      "paragraphs": 15,
+      "lists": 7,
+      "images": 16,
+      "faqs": 5,
+      "quotes": 5,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/service/shockwave-therapy/",
+      "source": "https://www.healthsourcechiro.com/service/shockwave-therapy/",
+      "type": "service",
+      "title": "Shockwave Therapy",
+      "headings": 23,
+      "paragraphs": 19,
+      "lists": 10,
+      "images": 18,
+      "faqs": 6,
+      "quotes": 4,
+      "sharedSectionsOmitted": [
+        "Why Choose HealthSource",
+        "Related Blogs"
+      ]
+    },
+    {
+      "path": "/blog/category/back-pain/",
+      "source": "https://www.healthsourcechiro.com/blog/category/back-pain/",
+      "type": "blog-category",
+      "title": "Back Pain",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 7,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/carpal-tunnel/",
+      "source": "https://www.healthsourcechiro.com/blog/category/carpal-tunnel/",
+      "type": "blog-category",
+      "title": "Carpal Tunnel",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 4,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/chiropractic/",
+      "source": "https://www.healthsourcechiro.com/blog/category/chiropractic/",
+      "type": "blog-category",
+      "title": "Chiropractic",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 6,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/chiropractic-adjustments/",
+      "source": "https://www.healthsourcechiro.com/blog/category/chiropractic-adjustments/",
+      "type": "blog-category",
+      "title": "Chiropractic Adjustments",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 4,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/chiropractic-benefits/",
+      "source": "https://www.healthsourcechiro.com/blog/category/chiropractic-benefits/",
+      "type": "blog-category",
+      "title": "Chiropractic Benefits",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 13,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/foot-ankle-pain/",
+      "source": "https://www.healthsourcechiro.com/blog/category/foot-ankle-pain/",
+      "type": "blog-category",
+      "title": "Foot/Ankle Pain",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/headaches-migraines/",
+      "source": "https://www.healthsourcechiro.com/blog/category/headaches-migraines/",
+      "type": "blog-category",
+      "title": "Headaches/Migraines",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/hip-knee-pain/",
+      "source": "https://www.healthsourcechiro.com/blog/category/hip-knee-pain/",
+      "type": "blog-category",
+      "title": "Hip/Knee Pain",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 3,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/injuries/",
+      "source": "https://www.healthsourcechiro.com/blog/category/injuries/",
+      "type": "blog-category",
+      "title": "Injuries",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 8,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/injury-prevention/",
+      "source": "https://www.healthsourcechiro.com/blog/category/injury-prevention/",
+      "type": "blog-category",
+      "title": "Injury Prevention",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/neck-pain/",
+      "source": "https://www.healthsourcechiro.com/blog/category/neck-pain/",
+      "type": "blog-category",
+      "title": "Neck Pain",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 6,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/personal-injury/",
+      "source": "https://www.healthsourcechiro.com/blog/category/personal-injury/",
+      "type": "blog-category",
+      "title": "Personal Injury",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 7,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/sciatica/",
+      "source": "https://www.healthsourcechiro.com/blog/category/sciatica/",
+      "type": "blog-category",
+      "title": "Sciatica",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 2,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/shoulder-arm-pain/",
+      "source": "https://www.healthsourcechiro.com/blog/category/shoulder-arm-pain/",
+      "type": "blog-category",
+      "title": "Shoulder/Arm Pain",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 4,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/sports-injury/",
+      "source": "https://www.healthsourcechiro.com/blog/category/sports-injury/",
+      "type": "blog-category",
+      "title": "Sports Injury",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 5,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/blog/category/chiropractic-benefits/wellness/",
+      "source": "https://www.healthsourcechiro.com/blog/category/chiropractic-benefits/wellness/",
+      "type": "blog-category",
+      "title": "Wellness",
+      "headings": 0,
+      "paragraphs": 0,
+      "lists": 1,
+      "images": 9,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/best-sellers/",
+      "source": "https://www.healthsourcechiro.com/products/best-sellers/",
+      "type": "products",
+      "title": "Product Category: Best Sellers",
+      "headings": 18,
+      "paragraphs": 9,
+      "lists": 9,
+      "images": 9,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/energy/",
+      "source": "https://www.healthsourcechiro.com/products/energy/",
+      "type": "products",
+      "title": "Product Category: Energy",
+      "headings": 9,
+      "paragraphs": 5,
+      "lists": 4,
+      "images": 4,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/heart-health/",
+      "source": "https://www.healthsourcechiro.com/products/heart-health/",
+      "type": "products",
+      "title": "Product Category: Heart Health",
+      "headings": 10,
+      "paragraphs": 5,
+      "lists": 5,
+      "images": 5,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/immune-system/",
+      "source": "https://www.healthsourcechiro.com/products/immune-system/",
+      "type": "products",
+      "title": "Product Category: Immune System",
+      "headings": 11,
+      "paragraphs": 6,
+      "lists": 5,
+      "images": 5,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/movement/",
+      "source": "https://www.healthsourcechiro.com/products/movement/",
+      "type": "products",
+      "title": "Product Category: Movement",
+      "headings": 11,
+      "paragraphs": 6,
+      "lists": 5,
+      "images": 5,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/muscle-bone-joint/",
+      "source": "https://www.healthsourcechiro.com/products/muscle-bone-joint/",
+      "type": "products",
+      "title": "Product Category: Muscle, Bone + Joint",
+      "headings": 17,
+      "paragraphs": 9,
+      "lists": 8,
+      "images": 8,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/pain-inflammation/",
+      "source": "https://www.healthsourcechiro.com/products/pain-inflammation/",
+      "type": "products",
+      "title": "Product Category: Pain + Inflammation",
+      "headings": 18,
+      "paragraphs": 9,
+      "lists": 9,
+      "images": 9,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/posture/",
+      "source": "https://www.healthsourcechiro.com/products/posture/",
+      "type": "products",
+      "title": "Product Category: Posture",
+      "headings": 11,
+      "paragraphs": 6,
+      "lists": 5,
+      "images": 5,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/sleep/",
+      "source": "https://www.healthsourcechiro.com/products/sleep/",
+      "type": "products",
+      "title": "Product Category: Sleep",
+      "headings": 9,
+      "paragraphs": 5,
+      "lists": 4,
+      "images": 4,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    },
+    {
+      "path": "/products/wellness/",
+      "source": "https://www.healthsourcechiro.com/products/wellness/",
+      "type": "products",
+      "title": "Product Category: Wellness",
+      "headings": 12,
+      "paragraphs": 6,
+      "lists": 6,
+      "images": 6,
+      "faqs": 0,
+      "quotes": 0,
+      "sharedSectionsOmitted": []
+    }
+  ],
+  "clinics": 144,
+  "clinicsWithDetailPage": 144
+}

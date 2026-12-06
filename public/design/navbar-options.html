@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Navbar &amp; logo review · HealthSource</title>
+<link rel="icon" href="/brand/healthsource-favicon-3-300x300.png">
+<style>
+@font-face {
+  font-family: "Inter Tight";
+  src: url("/design/fonts/inter-tight-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --red: #eb0045;
+  --red-deep: #b80036;
+  --navy: #1d252d;
+  --ink: #0d0f12;
+  --paper: #f4f2ef;
+  --line: rgba(13, 15, 18, 0.1);
+  --muted: rgba(13, 15, 18, 0.58);
+  --chrome: #101215;
+  --chrome-2: #181b1f;
+  --chrome-line: rgba(255, 255, 255, 0.1);
+  --chrome-muted: rgba(255, 255, 255, 0.56);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --font: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: var(--font);
+  background: var(--chrome);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  font-size: 15px;
+  line-height: 1.35;
+}
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; border-radius: 8px; }
+
+/* ======================================================= review chrome */
+.app {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+.topbar {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 28px;
+  border-bottom: 1px solid var(--chrome-line);
+}
+.topbar h1 { margin: 0; font-size: 17px; font-weight: 500; letter-spacing: -0.01em; }
+.topbar h1 b { color: var(--red); font-weight: 600; }
+.topbar .note { color: var(--chrome-muted); font-size: 13px; }
+.seg {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: 8px;
+  background: var(--chrome-2);
+  border: 1px solid var(--chrome-line);
+}
+.seg button {
+  border: 0;
+  background: transparent;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--chrome-muted);
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  transition: background 0.25s var(--ease), color 0.25s var(--ease);
+}
+.seg button[aria-pressed="true"] { background: #fff; color: var(--ink); }
+.seg svg { width: 14px; height: 14px; }
+
+.side {
+  border-right: 1px solid var(--chrome-line);
+  padding: 22px 20px 120px;
+  overflow-y: auto;
+}
+.side h2 {
+  margin: 0 0 12px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--chrome-muted);
+  display: flex;
+  justify-content: space-between;
+}
+.side h2 span { letter-spacing: 0.02em; text-transform: none; font-weight: 400; }
+.group + .group { margin-top: 30px; }
+.opts { display: grid; gap: 8px; }
+.opt {
+  position: relative;
+  border-radius: 8px;
+  background: var(--chrome-2);
+  border: 1px solid var(--chrome-line);
+  transition: border-color 0.25s var(--ease), background 0.25s var(--ease);
+}
+.opt[data-previewing="true"] { border-color: rgba(255, 255, 255, 0.42); background: #1e2226; }
+.opt[data-chosen="true"] { border-color: var(--red); box-shadow: inset 0 0 0 1px var(--red); }
+.opt-main {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 4px 12px;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  padding: 14px 92px 14px 14px;
+  border-radius: 8px;
+}
+.opt-key {
+  grid-row: span 2;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  font-weight: 600;
+  font-size: 15px;
+}
+.opt[data-previewing="true"] .opt-key { background: #fff; color: var(--ink); }
+.opt-name { font-weight: 600; font-size: 15px; letter-spacing: -0.01em; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.opt-why { color: var(--chrome-muted); font-size: 12.5px; line-height: 1.4; }
+.tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 7px;
+  border-radius: 8px;
+  background: rgba(235, 0, 69, 0.16);
+  color: #ff7aa0;
+}
+.tag--muted { background: rgba(255, 255, 255, 0.08); color: var(--chrome-muted); }
+.opt-pick {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  border: 1px solid var(--chrome-line);
+  background: transparent;
+  border-radius: 8px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  transition: background 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+.opt-pick:hover { border-color: rgba(255, 255, 255, 0.5); }
+.opt-pick[aria-pressed="true"] { background: var(--red); border-color: var(--red); }
+.logo-swatch {
+  grid-column: 1 / -1;
+  margin-top: 10px;
+  margin-right: -78px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 54px;
+}
+.logo-swatch > span { display: flex; align-items: center; justify-content: center; padding: 0 10px; overflow: hidden; }
+.logo-swatch .sw-light { background: #fff; color: var(--navy); }
+.logo-swatch .sw-dark { background: #1b1d20; color: #fff; }
+.logo-swatch .lg2 .rule, .logo-swatch .lg2 .d { display: none; }
+.logo-swatch .lg3 .d { display: none; }
+
+/* stage */
+.stage-wrap { padding: 26px 28px 120px; min-width: 0; }
+.stage-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.stage-title { font-size: 26px; letter-spacing: -0.03em; font-weight: 500; margin: 0; }
+.stage-title small { display: block; font-size: 13px; letter-spacing: 0; color: var(--chrome-muted); margin-top: 4px; font-weight: 400; }
+.viewport-host { position: relative; }
+.frame-scaler { transform-origin: top left; }
+.device {
+  position: relative;
+  background: #fff;
+  color: var(--ink);
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+.device.is-phone { border-radius: 8px; box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.8), 0 0 0 10px #050608, 0 0 0 11px rgba(255, 255, 255, 0.12); }
+.ctx-label {
+  position: absolute;
+  z-index: 40;
+  right: 14px;
+  bottom: 14px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: rgba(13, 15, 18, 0.72);
+  color: #fff;
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* selection bar */
+.selbar {
+  grid-column: 1 / -1;
+  position: sticky;
+  bottom: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 14px 28px;
+  background: rgba(16, 18, 21, 0.92);
+  backdrop-filter: blur(14px);
+  border-top: 1px solid var(--chrome-line);
+}
+.sel-col { display: grid; gap: 2px; min-width: 0; }
+.sel-col .k { font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--chrome-muted); font-weight: 600; }
+.sel-col .v { font-size: 14.5px; font-weight: 500; }
+.sel-col .v em { font-style: normal; color: var(--chrome-muted); }
+.sel-divider { width: 1px; align-self: stretch; background: var(--chrome-line); }
+.sel-actions { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+.btn {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 18px;
+  font-weight: 600;
+  font-size: 14px;
+  background: #fff;
+  color: var(--ink);
+  transition: background 0.25s var(--ease), color 0.25s var(--ease), opacity 0.25s;
+}
+.btn:hover { background: #294065; color: #fff; }
+.btn:disabled { opacity: 0.35; cursor: not-allowed; background: #fff; color: var(--ink); }
+.btn--ghost { background: transparent; color: #fff; border: 1px solid var(--chrome-line); }
+.btn--ghost:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.copy-status { font-size: 12.5px; color: var(--chrome-muted); min-width: 0; }
+.copy-fallback {
+  width: 100%;
+  margin-top: 6px;
+  background: var(--chrome-2);
+  color: #fff;
+  border: 1px solid var(--chrome-line);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+  resize: none;
+}
+.copy-fallback[hidden] { display: none; }
+
+@media (max-width: 980px) {
+  .app { grid-template-columns: 1fr; }
+  .side { border-right: 0; border-bottom: 1px solid var(--chrome-line); padding-bottom: 24px; }
+  .opts { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .stage-wrap { padding: 20px 16px 40px; }
+  .topbar { padding: 14px 16px; flex-wrap: wrap; }
+  .selbar { padding: 12px 16px; gap: 12px; }
+  .sel-divider { display: none; }
+  .sel-actions { margin-left: 0; width: 100%; }
+  .sel-actions .btn { flex: 1; }
+}
+
+/* ===================================================== mockup content */
+.mock { position: relative; font-family: var(--font); }
+.mock button { font-family: var(--font); }
+.sec { position: relative; overflow: hidden; }
+.sec--hero { height: 600px; color: #fff; background: #000; }
+.is-phone .sec--hero { height: 700px; }
+.sec--hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; }
+.sec--hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.42) 0%, rgba(0, 0, 0, 0) 26%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.12) 52%, rgba(0, 0, 0, 0) 72%);
+}
+.hero-copy { position: absolute; z-index: 2; left: 40px; right: 40px; bottom: 40px; display: grid; gap: 18px; }
+.is-phone .hero-copy { left: 20px; right: 20px; bottom: 58px; }
+.hero-copy h3 { margin: 0; font-weight: 400; font-size: 76px; line-height: 0.95; letter-spacing: -0.045em; }
+.is-phone .hero-copy h3 { font-size: 46px; }
+.hero-copy p { margin: 0; max-width: 440px; font-size: 16px; color: rgba(255, 255, 255, 0.86); }
+.hero-btns { display: flex; gap: 6px; }
+.pill { border-radius: 8px; padding: 15px 28px; font-weight: 700; font-size: 15px; border: 0; }
+.pill--white { background: #fff; color: #000; }
+.pill--glass { background: rgba(0, 0, 0, 0.3); color: #fff; border: 1px solid rgba(255, 255, 255, 0.18); }
+
+.sec--light { height: 460px; background: #fff; color: var(--ink); }
+.is-phone .sec--light { height: 560px; }
+.light-copy { position: absolute; left: 40px; right: 40px; top: 150px; display: grid; grid-template-columns: 1fr 2fr; gap: 32px; }
+.is-phone .light-copy { left: 20px; right: 20px; top: 128px; grid-template-columns: 1fr; gap: 14px; }
+.light-copy .lbl { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(0, 0, 0, 0.48); font-weight: 500; }
+.light-copy h4 { margin: 0; font-weight: 400; font-size: 40px; line-height: 1.02; letter-spacing: -0.035em; }
+.is-phone .light-copy h4 { font-size: 30px; }
+.light-copy p { margin: 18px 0 0; color: rgba(0, 0, 0, 0.62); max-width: 560px; }
+.ghostline { height: 10px; border-radius: 8px; background: #eeeeee; margin-top: 12px; }
+
+.toast {
+  position: absolute;
+  z-index: 60;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(0.96);
+  background: rgba(13, 15, 18, 0.9);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
+  white-space: nowrap;
+}
+.toast.show { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+
+/* ------------------------------------------------- logo lockups */
+.lg { display: inline-flex; align-items: center; line-height: 1; white-space: nowrap; }
+.lg img { display: block; width: auto; }
+.lg1 { gap: 12px; }
+.lg2 { gap: 12px; font-weight: 600; letter-spacing: -0.035em; }
+.lg2 .w { font-size: var(--lg-size, 22px); }
+.lg2 .w b { font-weight: 600; color: var(--red); }
+.lg2 .rule { width: 1px; height: 1.05em; background: currentColor; opacity: 0.28; font-size: var(--lg-size, 22px); }
+.lg2 .d { font-size: 10px; letter-spacing: 0.26em; text-transform: uppercase; font-weight: 500; opacity: 0.72; }
+.lg3 { gap: 10px; }
+.lg3 svg { display: block; width: var(--lg-mark, 32px); height: var(--lg-mark, 32px); flex: none; }
+.lg3 .stack { display: grid; gap: 3px; }
+.lg3 .w { font-size: var(--lg-size, 19px); font-weight: 600; letter-spacing: -0.03em; }
+.lg3 .d { font-size: 10.5px; font-style: italic; letter-spacing: 0.01em; opacity: 0.7; font-weight: 500; }
+.is-phone .lg2 .rule, .is-phone .lg2 .d { display: none; }
+
+/* ------------------------------------------------- shared nav bits */
+.nv { position: absolute; z-index: 20; inset: 0; pointer-events: none; }
+.nv > * { pointer-events: auto; }
+.nv > .panel:not(.open) { pointer-events: none; }
+.nv a, .nv button { text-decoration: none; }
+.nl { border: 0; background: transparent; padding: 8px 2px; font-size: 15px; font-weight: 500; letter-spacing: -0.005em; position: relative; display: inline-flex; align-items: center; gap: 6px; }
+.nl[aria-current="page"]::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: 1px; height: 2px; border-radius: 0; background: var(--red); }
+.chev { width: 10px; height: 10px; transition: transform 0.3s var(--ease); }
+[aria-expanded="true"] > .chev { transform: rotate(180deg); }
+.panel { visibility: hidden; opacity: 0; transition: opacity 0.28s var(--ease), transform 0.35s var(--ease), visibility 0s linear 0.35s; }
+.panel.open { visibility: visible; opacity: 1; transition: opacity 0.28s var(--ease), transform 0.35s var(--ease), visibility 0s; }
+.cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.cols h5 { margin: 0 0 10px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; opacity: 0.55; }
+.cols ul, .mlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.cols .nl { font-size: 15px; padding: 6px 0; }
+.redbtn { border: 0; border-radius: 8px; background: var(--red); color: #fff; font-weight: 600; font-size: 14px; padding: 12px 20px; white-space: nowrap; transition: background 0.25s var(--ease); }
+.redbtn:hover { background: var(--red-deep); }
+.menu-ico { width: 16px; height: 16px; }
+
+/* ================================================ A · Floating dark bar */
+.nA .bar {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 64px);
+  max-width: 1160px;
+  height: 66px;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 0 9px 0 26px;
+}
+.nA.t-dark .bar { background: rgba(16, 16, 18, 0.4); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); border: 1px solid rgba(255, 255, 255, 0.16); color: #fff; }
+.nA.t-light .bar { background: rgba(255, 255, 255, 0.94); border: 1px solid rgba(29, 37, 45, 0.08); box-shadow: 0 14px 34px -16px rgba(29, 37, 45, 0.28); color: var(--navy); }
+.nA .links { display: flex; gap: 26px; margin: 0 auto; }
+.nA .right { display: flex; align-items: center; gap: 18px; }
+.nA .sub { font-size: 14px; opacity: 0.75; }
+.nA .drop {
+  position: absolute;
+  top: 98px;
+  left: 50%;
+  width: 760px;
+  transform: translate(-50%, -8px);
+  border-radius: 8px;
+  padding: 26px 28px 22px;
+}
+.nA .drop.open { transform: translate(-50%, 0); }
+.nA.t-dark .drop { background: rgba(18, 18, 20, 0.86); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); color: #fff; border: 1px solid rgba(255, 255, 255, 0.12); }
+.nA.t-light .drop { background: #fff; color: var(--navy); box-shadow: 0 30px 60px -24px rgba(29, 37, 45, 0.35); border: 1px solid rgba(29, 37, 45, 0.06); }
+.drop-foot { margin-top: 18px; padding-top: 14px; border-top: 1px solid currentColor; border-color: rgba(127, 127, 127, 0.22); display: flex; justify-content: space-between; align-items: center; font-size: 14px; }
+.nA .mbtn { display: none; }
+.is-phone .nA .bar { top: 12px; width: calc(100% - 24px); height: 58px; padding: 0 7px 0 18px; gap: 10px; }
+.is-phone .nA .links, .is-phone .nA .sub, .is-phone .nA .cta { display: none; }
+.is-phone .nA .right { margin-left: auto; }
+.is-phone .nA .mbtn { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 8px; padding: 11px 16px; font-weight: 600; font-size: 14px; }
+.nA.t-dark .mbtn { background: #fff; color: #000; }
+.nA.t-light .mbtn { background: #294065; color: #fff; }
+.nA .sheet {
+  position: absolute;
+  top: 80px;
+  left: 12px;
+  right: 12px;
+  border-radius: 8px;
+  padding: 18px 20px 20px;
+  transform: translateY(-8px);
+}
+.nA .sheet.open { transform: none; }
+.nA.t-dark .sheet { background: rgba(18, 18, 20, 0.94); color: #fff; backdrop-filter: blur(20px); }
+.nA.t-light .sheet { background: #fff; color: var(--navy); box-shadow: 0 30px 60px -24px rgba(29, 37, 45, 0.35); }
+.sheet .mlist .nl { font-size: 22px; letter-spacing: -0.02em; padding: 8px 0; width: 100%; justify-content: space-between; }
+.sheet .redbtn { width: 100%; margin-top: 14px; padding: 15px; font-size: 15px; }
+.sheet .subrow { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; opacity: 0.7; }
+.sheet .subrow .nl { font-size: 13px; padding: 4px 0; }
+
+/* ============================================== B · Editorial minimal */
+.nB .bar { height: 92px; display: flex; align-items: center; justify-content: space-between; padding: 0 40px; }
+.nB.t-dark .bar { color: #fff; }
+.nB.t-light .bar { background: #fff; color: var(--navy); border-bottom: 1px solid rgba(29, 37, 45, 0.1); } /* live site: opaque white bar once scrolled */
+.nB .right { display: flex; align-items: center; gap: 28px; }
+.nB .find { border: 0; background: transparent; font-size: 15px; font-weight: 500; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; padding: 8px 0; }
+.nB .menu { border: 0; background: transparent; display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; letter-spacing: 0.04em; padding: 8px 0; }
+.dots { display: grid; grid-template-columns: repeat(2, 4px); gap: 3px; }
+.dots i { width: 4px; height: 4px; border-radius: 0; background: currentColor; }
+.nB .over {
+  position: absolute;
+  z-index: 30;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 460px;
+  background: #0f1012;
+  color: #fff;
+  padding: 26px 40px 32px;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(24px);
+}
+.nB .over.open { transform: none; }
+.nB .over-top { display: flex; justify-content: space-between; align-items: center; height: 40px; margin-bottom: 26px; }
+.nB .over .mlist .nl { font-size: 38px; letter-spacing: -0.035em; font-weight: 400; padding: 4px 0; color: rgba(255, 255, 255, 0.5); }
+.nB .over .mlist .nl:hover, .nB .over .mlist .nl[aria-current="page"] { color: #fff; }
+.nB .over .mlist .nl[aria-current="page"]::after { display: none; }
+.nB .over-foot { margin-top: auto; display: grid; gap: 14px; }
+.nB .over-foot .smalls { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13.5px; }
+.nB .over-foot .smalls .nl { font-size: 13.5px; padding: 2px 0; color: rgba(255, 255, 255, 0.72); }
+.is-phone .nB .bar { height: 76px; padding: 0 20px; }
+.is-phone .nB .find { display: none; }
+.is-phone .nB .over { width: 100%; padding: 18px 20px 26px; }
+.is-phone .nB .over .mlist .nl { font-size: 32px; }
+
+/* ============================================== C · Clinical two-tier */
+.nC .util { height: 36px; background: var(--navy); color: rgba(255, 255, 255, 0.8); display: flex; align-items: center; justify-content: space-between; padding: 0 40px; font-size: 12.5px; }
+.nC .util .nl { font-size: 12.5px; padding: 4px 0; font-weight: 500; }
+.nC .util .l { display: flex; gap: 20px; }
+.nC .util .hl { color: #fff; }
+.nC .util .hl b { color: #ff7aa0; font-weight: 600; }
+.nC .bar { height: 76px; background: #fff; color: var(--navy); display: flex; align-items: center; gap: 36px; padding: 0 40px; border-bottom: 1px solid rgba(29, 37, 45, 0.09); }
+.nC .links { display: flex; gap: 30px; margin-left: auto; }
+.nC .links .nl[aria-current="page"]::after { bottom: -1px; }
+.nC .mega {
+  position: absolute;
+  top: 112px;
+  left: 0;
+  right: 0;
+  background: #fff;
+  color: var(--navy);
+  border-bottom: 1px solid rgba(29, 37, 45, 0.09);
+  box-shadow: 0 40px 60px -40px rgba(29, 37, 45, 0.45);
+  padding: 30px 40px 34px;
+  display: grid;
+  grid-template-columns: 3fr 1.25fr;
+  gap: 40px;
+  transform: translateY(-6px);
+}
+.nC .mega.open { transform: none; }
+.nC .feature { border-radius: 8px; overflow: hidden; position: relative; min-height: 180px; color: #fff; display: flex; align-items: flex-end; padding: 18px; }
+.nC .feature img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.nC .feature::before { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0) 70%); z-index: 1; }
+.nC .feature .nl { position: relative; z-index: 2; font-size: 17px; font-weight: 600; text-align: left; }
+.nC .mbtn { display: none; }
+.is-phone .nC .util { padding: 0 16px; justify-content: center; }
+.is-phone .nC .util .l { display: none; }
+.is-phone .nC .bar { height: 66px; padding: 0 16px; gap: 10px; }
+.is-phone .nC .links, .is-phone .nC .cta { display: none; }
+.is-phone .nC .mbtn { display: inline-flex; margin-left: auto; align-items: center; gap: 8px; border: 1px solid rgba(29, 37, 45, 0.16); background: #fff; color: var(--navy); border-radius: 8px; padding: 9px 13px; font-weight: 600; font-size: 14px; }
+.nC .acc { position: absolute; top: 102px; left: 0; right: 0; background: #fff; color: var(--navy); padding: 6px 16px 20px; box-shadow: 0 30px 40px -30px rgba(29, 37, 45, 0.45); transform: translateY(-6px); }
+.nC .acc.open { transform: none; }
+.nC .acc .row { border-bottom: 1px solid rgba(29, 37, 45, 0.09); }
+.nC .acc .row > .nl { width: 100%; justify-content: space-between; font-size: 17px; padding: 15px 0; }
+.nC .acc .sub { display: none; padding: 0 0 12px 12px; }
+.nC .acc .sub.open { display: grid; }
+.nC .acc .sub .nl { font-size: 15px; padding: 6px 0; opacity: 0.85; }
+.nC .acc .redbtn { width: 100%; margin-top: 16px; padding: 15px; }
+.nC-offset .hero-copy { bottom: 40px; }
+
+/* ============================================== D · Search-first */
+.nD .bar { height: 90px; display: flex; align-items: center; gap: 24px; padding: 0 40px; }
+.nD.t-dark .bar { color: #fff; }
+.nD.t-light .bar { background: #fff; color: var(--navy); border-bottom: 1px solid rgba(29, 37, 45, 0.08); }
+.nD form { margin: 0 auto; width: 440px; position: relative; }
+.nD input {
+  width: 100%;
+  height: 48px;
+  border-radius: 8px;
+  padding: 0 56px 0 46px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.25s, background 0.25s;
+}
+.nD.t-dark input { background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.24); color: #fff; backdrop-filter: blur(12px); }
+.nD.t-dark input::placeholder { color: rgba(255, 255, 255, 0.78); }
+.nD.t-light input { background: #f1f2f3; border: 1px solid transparent; color: var(--navy); }
+.nD.t-light input::placeholder { color: rgba(29, 37, 45, 0.6); }
+.nD input:focus-visible { border-color: var(--red); }
+.nD .s-ico { position: absolute; left: 17px; top: 50%; width: 16px; height: 16px; transform: translateY(-50%); opacity: 0.85; pointer-events: none; }
+.nD .go { position: absolute; right: 5px; top: 5px; width: 38px; height: 38px; border-radius: 8px; border: 0; background: var(--red); color: #fff; display: grid; place-items: center; }
+.nD .right { display: flex; align-items: center; gap: 18px; }
+.nD .book { border: 0; background: transparent; font-size: 15px; font-weight: 500; padding: 8px 0; }
+.nD .round { width: 46px; height: 46px; border-radius: 8px; display: grid; place-items: center; border: 1px solid currentColor; background: transparent; }
+.nD.t-dark .round { border-color: rgba(255, 255, 255, 0.4); }
+.nD.t-light .round { border-color: rgba(29, 37, 45, 0.2); }
+.nD .drawer {
+  position: absolute;
+  z-index: 30;
+  top: 12px;
+  right: 12px;
+  bottom: 12px;
+  width: 380px;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--navy);
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.55);
+  padding: 20px 24px 22px;
+  transform: translateX(16px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow: auto;
+}
+.nD .drawer.open { transform: none; }
+.nD .drawer-top { display: flex; justify-content: space-between; align-items: center; }
+.nD .drawer h5 { margin: 0 0 6px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.5; }
+.nD .drawer .mlist .nl { font-size: 19px; letter-spacing: -0.02em; padding: 4px 0; }
+.nD .drawer .redbtn { margin-top: auto; padding: 14px; flex: none; }
+.nD .sbtn { display: none; }
+.is-phone .nD .bar { height: 76px; padding: 0 16px; gap: 8px; }
+.is-phone .nD form { display: none; }
+.is-phone .nD .book { display: none; }
+.is-phone .nD .right { margin-left: auto; gap: 8px; }
+.is-phone .nD .sbtn { display: grid; }
+.is-phone .nD .drawer { width: auto; left: 12px; }
+.nD .msearch { position: absolute; top: 76px; left: 12px; right: 12px; transform: translateY(-6px); }
+.nD .msearch.open { transform: none; }
+.nD .msearch form { display: block; width: 100%; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div>
+      <h1><b>HealthSource</b> · Navigation &amp; logo review</h1>
+      <div class="note">Design concepts only — nothing here changes the live site.</div>
+    </div>
+    <div class="seg" role="group" aria-label="Preview device">
+      <button type="button" data-device="desktop" aria-pressed="true">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="9"/><path d="M5 14h6"/></svg>Desktop
+      </button>
+      <button type="button" data-device="phone" aria-pressed="false">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="1.5" width="8" height="13"/><path d="M7 12.5h2"/></svg>Phone
+      </button>
+    </div>
+  </header>
+
+  <aside class="side" aria-label="Options">
+    <section class="group" aria-labelledby="g-nav">
+      <h2 id="g-nav">Navigation <span>preview · choose</span></h2>
+      <div class="opts" id="navOpts"></div>
+    </section>
+    <section class="group" aria-labelledby="g-logo">
+      <h2 id="g-logo">Logo <span>preview · choose</span></h2>
+      <div class="opts" id="logoOpts"></div>
+    </section>
+  </aside>
+
+  <main class="stage-wrap">
+    <div class="stage-head">
+      <h2 class="stage-title" id="stageTitle" aria-live="polite"></h2>
+      <div class="seg" role="group" aria-label="Context">
+        <button type="button" data-ctx="both" aria-pressed="true">Photo + light</button>
+        <button type="button" data-ctx="hero" aria-pressed="false">Photo</button>
+        <button type="button" data-ctx="light" aria-pressed="false">Light page</button>
+      </div>
+    </div>
+    <div class="viewport-host" id="host">
+      <div class="frame-scaler" id="scaler">
+        <div class="device" id="device"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="selbar" aria-label="Your selection">
+    <div class="sel-col">
+      <span class="k">Live on site</span>
+      <span class="v" id="recText"></span>
+    </div>
+    <div class="sel-divider"></div>
+    <div class="sel-col">
+      <span class="k">Your choice</span>
+      <span class="v" id="choiceText"></span>
+    </div>
+    <div class="sel-actions">
+      <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
+      <button type="button" class="btn btn--ghost" id="resetBtn">Reset</button>
+      <button type="button" class="btn" id="copyBtn">Copy choice</button>
+    </div>
+    <textarea class="copy-fallback" id="copyFallback" rows="2" readonly hidden aria-label="Choice text to copy"></textarea>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const HERO = "/media/2024/11/OUW-HealthSource-9986-jpg.webp";
+  const FEATURE = "/media/2024/06/Frame-785-1-jpg.webp";
+  const STORE = "hs-navbar-review-v1";
+  const REC = { nav: "B", logo: "1" }; // what is live on the site
+
+  const NAVS = {
+    A: { name: "Floating dark bar", why: "Visible links + a red Find a Clinic button in a dark translucent bar. Discoverable, works on photo and white." },
+    B: { name: "Editorial minimal", why: "Evolution of the current bar: logo, Find a Clinic link and a full-height menu. Quietest, most image-led." },
+    C: { name: "Clinical two-tier", why: "Navy utility strip + solid white bar with a mega menu. Most conventional and information-dense." },
+    D: { name: "Search-first", why: "A clinic search field is the centre of the bar; everything else lives in a side drawer." },
+  };
+  const LOGOS = {
+    "1": { name: "Official mark + lockup", tag: "Official", why: "Square HS mark beside the horizontal logo. White tagline on dark backgrounds." },
+    "2": { name: "Editorial wordmark", tag: "Concept", why: "HealthSource set in the site typeface, red “Source”, Chiropractic descriptor." },
+    "3": { name: "Monogram + wordmark", tag: "Concept", why: "A fine-line square HS mark beside a calm wordmark and the official tagline." },
+  };
+
+  const PAIN = [
+    ["Spine-related", ["Neck Pain", "Back Pain", "Headaches + Migraines", "Sciatica"]],
+    ["Injuries", ["Workplace Injury", "Sports Injury", "Auto Injury", "Personal Injury"]],
+    ["Extremities", ["Carpal Tunnel", "Hip + Knee Pain", "Shoulder + Arm Pain", "Foot + Ankle Pain"]],
+  ];
+
+  const state = { previewNav: REC.nav, previewLogo: REC.logo, device: "desktop", ctx: "both", chosen: { nav: null, logo: null } };
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORE) || "null");
+    if (saved && typeof saved === "object") {
+      state.chosen.nav = NAVS[saved.nav] ? saved.nav : null;
+      state.chosen.logo = LOGOS[saved.logo] ? saved.logo : null;
+    }
+  } catch (e) { /* storage unavailable */ }
+  if (state.chosen.nav) state.previewNav = state.chosen.nav;
+  if (state.chosen.logo) state.previewLogo = state.chosen.logo;
+  if (window.matchMedia("(max-width: 700px)").matches) state.device = "phone";
+
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  const chev = '<svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5"/></svg>';
+  const burger = '<svg class="menu-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 5h12M2 11h12"/></svg>';
+  const closeIco = '<svg class="menu-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg>';
+  const searchIco = (cls) => `<svg class="${cls || "menu-ico"}" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>`;
+  const arrow = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+
+  /* ---------- logos: tone = surface behind the logo ('dark' | 'light'); h = cap size in px */
+  function logo(id, tone, h) {
+    const ink = tone === "dark" ? "#ffffff" : "#1d252d";
+    if (id === "1") {
+      const src = tone === "dark" ? "/brand/HealthSource-Logo-full-reversed.svg" : "/brand/HealthSource-Logo-full.svg";
+      // official artwork is 245 × 55 — height only, width follows the aspect ratio
+      const mh = Math.round(h * 1.47); // square HS-only mark, 128 × 128
+      return `<span class="lg lg1" style="color:${ink}"><img src="/brand/HealthSource-HS-mark.svg" alt="" style="height:${mh}px;width:${mh}px" width="${mh}" height="${mh}"><img src="${src}" alt="HealthSource — America’s Chiropractor" style="height:${h}px" width="${Math.round(h * 245 / 55)}" height="${h}"></span>`;
+    }
+    if (id === "2") {
+      const size = Math.round(h * 0.78);
+      return `<span class="lg lg2" style="color:${ink};--lg-size:${size}px" role="img" aria-label="HealthSource Chiropractic (concept wordmark)"><span class="w" aria-hidden="true">Health<b>Source</b></span><span class="rule" aria-hidden="true"></span><span class="d" aria-hidden="true">Chiropractic</span></span>`;
+    }
+    const mark = Math.round(h * 1.15);
+    const size = Math.round(h * 0.64);
+    return `<span class="lg lg3" style="color:${ink};--lg-mark:${mark}px;--lg-size:${size}px" role="img" aria-label="HealthSource, America’s Chiropractor (concept monogram lockup)">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1.4" y="1.4" width="37.2" height="37.2" fill="none" stroke="#eb0045" stroke-width="1.8"/>
+        <path d="M11.2 13v14M18.2 13v14M11.2 20h7" stroke="currentColor" stroke-width="2.3" stroke-linecap="square" fill="none"/>
+        <path d="M29.4 15.1c-.7-1.5-2.2-2.3-3.9-2.3-2.2 0-3.9 1.3-3.9 3.2 0 4.3 8.1 2.6 8.1 7.3 0 2.1-1.9 3.6-4.3 3.6-1.9 0-3.5-.9-4.2-2.5" stroke="#eb0045" stroke-width="2.3" stroke-linecap="square" fill="none"/></svg>
+      <span class="stack" aria-hidden="true"><span class="w">HealthSource</span><span class="d">America’s Chiropractor</span></span></span>`;
+  }
+
+  const L = (label, extra = "") => `<button type="button" class="nl" data-act="link" ${extra}>${label}</button>`;
+  const painCols = () => `<div class="cols">${PAIN.map(([h, items]) => `<div><h5>${h}</h5><ul>${items.map((i) => `<li>${L(i)}</li>`).join("")}</ul></div>`).join("")}</div>`;
+
+  /* ---------- the four directions. tone = 'dark' over the photo, 'light' on the white page */
+  function navA(tone, phone, uid) {
+    return `<div class="nv nA t-${tone}" data-nav>
+      <div class="bar">
+        ${logo(state.previewLogo, tone, phone ? 22 : 26)}
+        <nav class="links" aria-label="Primary (mock)">
+          <button type="button" class="nl" data-act="toggle" data-target="${uid}-drop" aria-expanded="false" aria-controls="${uid}-drop">Pain + Injuries ${chev}</button>
+          ${L("Services")}${L("About")}${L("Healthy Living")}
+        </nav>
+        <div class="right">
+          <button type="button" class="nl sub" data-act="link">Patient Portal</button>
+          <button type="button" class="redbtn cta" data-act="link">Find a Clinic</button>
+          <button type="button" class="mbtn" data-act="toggle" data-target="${uid}-sheet" aria-expanded="false" aria-controls="${uid}-sheet">${burger}Menu</button>
+        </div>
+      </div>
+      <div class="panel drop" id="${uid}-drop">${painCols()}
+        <div class="drop-foot"><span style="opacity:.7">Services may vary by clinic location</span>${L("All pain + injuries →")}</div></div>
+      <div class="panel sheet" id="${uid}-sheet">
+        <ul class="mlist">${["Pain + Injuries", "Services", "About HealthSource", "Healthy Living"].map((x) => `<li>${L(`${x} <span aria-hidden="true">›</span>`)}</li>`).join("")}</ul>
+        <button type="button" class="redbtn" data-act="link">Find a Clinic</button>
+        <div class="subrow">${L("Patient Portal")}${L("Payment Assistance")}</div>
+      </div>
+    </div>`;
+  }
+
+  function navB(tone, phone, uid) {
+    return `<div class="nv nB t-${tone}" data-nav>
+      <div class="bar">
+        ${logo(state.previewLogo, tone, phone ? 24 : 32)}
+        <div class="right">
+          <button type="button" class="find" data-act="link">Find a Clinic</button>
+          <button type="button" class="menu" data-act="toggle" data-target="${uid}-over" aria-expanded="false" aria-controls="${uid}-over">MENU <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
+        </div>
+      </div>
+      <div class="panel over" id="${uid}-over" role="dialog" aria-label="Menu (mock)">
+        <div class="over-top">${logo(state.previewLogo, "dark", phone ? 22 : 26)}
+          <button type="button" class="menu" data-act="close" style="color:#fff;border:0;background:none;display:inline-flex;gap:8px;align-items:center;font-weight:500">CLOSE ${closeIco}</button></div>
+        <ul class="mlist">${["Pain + Injuries", "Services", "About", "Healthy Living", "Find a Clinic"].map((x) => `<li>${L(x)}</li>`).join("")}</ul>
+        <div class="over-foot">
+          <div class="smalls">${["Our Process", "Testimonials", "Products", "Payment Assistance", "Patient Portal ↗", "Careers ↗"].map((x) => L(x)).join("")}</div>
+          <button type="button" class="redbtn" data-act="link" style="justify-self:start">Schedule Appointment</button>
+        </div>
+      </div>
+    </div>`;
+  }
+
+  function navC(tone, phone, uid) {
+    return `<div class="nv nC" data-nav>
+      <div class="util">
+        <div class="l">${L("Patient Portal")}${L("Payment Assistance")}${L("Careers")}</div>
+        <span class="hl"><b>144</b> clinics in 31 states · ${L("Find yours →")}</span>
+      </div>
+      <div class="bar">
+        ${logo(state.previewLogo, "light", phone ? 24 : 32)}
+        <nav class="links" aria-label="Primary (mock)">
+          <button type="button" class="nl" data-act="toggle" data-target="${uid}-mega" aria-expanded="false" aria-controls="${uid}-mega">Pain + Injuries ${chev}</button>
+          ${L("Services")}${L("About")}${L("Healthy Living")}
+        </nav>
+        <button type="button" class="redbtn cta" data-act="link">Book an Appointment</button>
+        <button type="button" class="mbtn" data-act="toggle" data-target="${uid}-acc" aria-expanded="false" aria-controls="${uid}-acc">${burger}Menu</button>
+      </div>
+      <div class="panel mega" id="${uid}-mega">${painCols()}
+        <div class="feature"><img src="${FEATURE}" alt="">${L("Not sure what’s causing it? Get an evaluation →")}</div></div>
+      <div class="panel acc" id="${uid}-acc">
+        <div class="row"><button type="button" class="nl" data-act="sub" aria-expanded="false" data-target="${uid}-sub">Pain + Injuries ${chev}</button>
+          <div class="sub" id="${uid}-sub">${PAIN.flatMap(([, i]) => i).slice(0, 8).map((x) => L(x)).join("")}</div></div>
+        ${["Services", "About", "Healthy Living", "Patient Portal"].map((x) => `<div class="row">${L(`${x} <span aria-hidden="true">›</span>`)}</div>`).join("")}
+        <button type="button" class="redbtn" data-act="link">Book an Appointment</button>
+      </div>
+    </div>`;
+  }
+
+  function navD(tone, phone, uid) {
+    const form = (id) => `<form data-act="search" role="search" aria-label="Find a clinic (mock)">
+        ${searchIco("s-ico")}<input id="${id}" type="search" placeholder="Find a clinic — city, state or ZIP" aria-label="City, state or ZIP">
+        <button type="submit" class="go" aria-label="Search clinics">${arrow}</button></form>`;
+    return `<div class="nv nD t-${tone}" data-nav>
+      <div class="bar">
+        ${logo(state.previewLogo, tone, phone ? 22 : 28)}
+        ${form(uid + "-q")}
+        <div class="right">
+          <button type="button" class="book" data-act="link">Book a visit</button>
+          <button type="button" class="round sbtn" data-act="toggle" data-target="${uid}-ms" aria-expanded="false" aria-controls="${uid}-ms" aria-label="Search clinics">${searchIco()}</button>
+          <button type="button" class="round" data-act="toggle" data-target="${uid}-drawer" aria-expanded="false" aria-controls="${uid}-drawer" aria-label="Menu">${burger}</button>
+        </div>
+      </div>
+      <div class="panel msearch" id="${uid}-ms">${form(uid + "-mq")}</div>
+      <div class="panel drawer" id="${uid}-drawer" role="dialog" aria-label="Menu (mock)">
+        <div class="drawer-top">${logo(state.previewLogo, "light", 24)}<button type="button" class="round" data-act="close" aria-label="Close menu" style="width:40px;height:40px;border:1px solid rgba(29,37,45,.2);background:none;display:grid;place-items:center;border-radius:8px">${closeIco}</button></div>
+        <div><h5>Care</h5><ul class="mlist">${["Pain + Injuries", "Services", "Our Process"].map((x) => `<li>${L(x)}</li>`).join("")}</ul></div>
+        <div><h5>HealthSource</h5><ul class="mlist">${["About", "Healthy Living", "Testimonials"].map((x) => `<li>${L(x)}</li>`).join("")}</ul></div>
+        <div><h5>Patients</h5><ul class="mlist">${["Patient Portal", "Payment Assistance"].map((x) => `<li>${L(x)}</li>`).join("")}</ul></div>
+        <button type="button" class="redbtn" data-act="link">Schedule Appointment</button>
+      </div>
+    </div>`;
+  }
+  const BUILD = { A: navA, B: navB, C: navC, D: navD };
+
+  /* ---------- stage */
+  const device = document.getElementById("device");
+  const scaler = document.getElementById("scaler");
+  const host = document.getElementById("host");
+  let uidN = 0;
+
+  function render() {
+    const phone = state.device === "phone";
+    const W = phone ? 390 : 1280;
+    device.className = "device mock" + (phone ? " is-phone" : "");
+    device.style.width = W + "px";
+    const build = BUILD[state.previewNav];
+    const hero = `<section class="sec sec--hero" aria-label="Preview on the hero photo">
+        <img src="${HERO}" alt="">${build("dark", phone, "m" + ++uidN)}
+        <div class="hero-copy"><h3>Live Life.<br>Pain-Free.</h3>
+          <p>Whether you’re seeking relief from back, neck, or joint pain, our experienced team is here to help you get back to doing what you love.</p>
+          <div class="hero-btns"><span class="pill pill--white">Find a Clinic</span><span class="pill pill--glass">Our Services</span></div></div>
+        <span class="ctx-label">On the hero photo</span></section>`;
+    const light = `<section class="sec sec--light" aria-label="Preview on a light page">
+        ${build("light", phone, "m" + ++uidN)}
+        <div class="light-copy"><div class="lbl">About HealthSource</div>
+          <div><h4>Welcome to HealthSource, your destination for modern, high-quality chiropractic care.</h4>
+          <p>Comprehensive evaluations, personalized care plans and same-day appointments at clinics across the country.</p>
+          <div class="ghostline" style="width:72%"></div><div class="ghostline" style="width:54%"></div></div></div>
+        <span class="ctx-label">On a light page · scrolled</span></section>`;
+    device.innerHTML = (state.ctx !== "light" ? hero : "") + (state.ctx !== "hero" ? light : "") + '<div class="toast" role="status" aria-live="polite"></div>';
+    fit();
+    paintChrome();
+  }
+
+  function fit() {
+    const W = parseFloat(device.style.width);
+    const avail = host.clientWidth;
+    const s = Math.min(1, avail / W);
+    scaler.style.transform = `scale(${s})`;
+    scaler.style.width = W + "px";
+    if (state.device === "phone" && s === 1) scaler.style.marginLeft = Math.max(0, (avail - W) / 2) + "px";
+    else scaler.style.marginLeft = "0px";
+    host.style.height = device.offsetHeight * s + "px";
+  }
+  new ResizeObserver(fit).observe(host);
+
+  /* ---------- mock interactions (scoped to the stage; nothing navigates) */
+  let toastT;
+  function toast(msg) {
+    const t = device.querySelector(".toast");
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastT);
+    toastT = setTimeout(() => t.classList.remove("show"), 1600);
+  }
+  function closeAll(scope, except) {
+    scope.querySelectorAll(".panel.open").forEach((p) => {
+      if (p === except) return;
+      p.classList.remove("open");
+      const b = scope.querySelector(`[data-target="${p.id}"]`);
+      if (b) b.setAttribute("aria-expanded", "false");
+    });
+  }
+  device.addEventListener("click", (e) => {
+    const el = e.target.closest("[data-act]");
+    const nav = e.target.closest("[data-nav]");
+    if (!el) {
+      if (!e.target.closest(".panel")) closeAll(device);
+      return;
+    }
+    const act = el.dataset.act;
+    if (act === "toggle") {
+      const panel = device.querySelector("#" + el.dataset.target);
+      const open = !panel.classList.contains("open");
+      closeAll(device, panel);
+      panel.classList.toggle("open", open);
+      el.setAttribute("aria-expanded", String(open));
+      if (open) {
+        const first = panel.querySelector("input, button");
+        if (first && el.dataset.target.endsWith("ms")) first.focus();
+      }
+    } else if (act === "sub") {
+      const sub = device.querySelector("#" + el.dataset.target);
+      const open = !sub.classList.contains("open");
+      sub.classList.toggle("open", open);
+      el.setAttribute("aria-expanded", String(open));
+    } else if (act === "close") {
+      const panel = el.closest(".panel");
+      closeAll(device);
+      const opener = nav && nav.querySelector(`[data-target="${panel.id}"]`);
+      if (opener) opener.focus();
+    } else if (act === "link") {
+      if (nav) {
+        nav.querySelectorAll('[aria-current="page"]').forEach((x) => x.removeAttribute("aria-current"));
+        if (el.classList.contains("nl")) el.setAttribute("aria-current", "page");
+      }
+      closeAll(device);
+      toast(`“${el.textContent.replace(/[›→↗]/g, "").trim()}” selected — preview only, links don’t navigate`);
+    }
+  });
+  device.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const q = e.target.querySelector("input").value.trim();
+    toast(q ? `Would open the clinic finder for “${q}”` : "Type a city, state or ZIP");
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    const open = device.querySelector(".panel.open");
+    if (!open) return;
+    closeAll(device);
+    const opener = device.querySelector(`[data-target="${open.id}"]`);
+    if (opener) opener.focus();
+  });
+
+  /* ---------- options + selection */
+  const navOpts = document.getElementById("navOpts");
+  const logoOpts = document.getElementById("logoOpts");
+  navOpts.innerHTML = Object.entries(NAVS).map(([k, v]) => `
+    <div class="opt" data-kind="nav" data-key="${k}">
+      <button type="button" class="opt-main" data-preview aria-pressed="false" aria-label="Preview direction ${k}, ${v.name}">
+        <span class="opt-key">${k}</span>
+        <span class="opt-name">${v.name}${k === REC.nav ? ' <span class="tag">Live on site</span>' : ""}</span>
+        <span class="opt-why">${v.why}</span>
+      </button>
+      <button type="button" class="opt-pick" data-pick aria-pressed="false" aria-label="Choose direction ${k}">Choose</button>
+    </div>`).join("");
+  logoOpts.innerHTML = Object.entries(LOGOS).map(([k, v]) => `
+    <div class="opt" data-kind="logo" data-key="${k}">
+      <button type="button" class="opt-main" data-preview aria-pressed="false" aria-label="Preview logo ${k}, ${v.name}">
+        <span class="opt-key">${k}</span>
+        <span class="opt-name">${v.name} <span class="tag ${k === "1" ? "tag--muted" : ""}">${v.tag}</span>${k === REC.logo ? ' <span class="tag">Live on site</span>' : ""}</span>
+        <span class="opt-why">${v.why}</span>
+        <span class="logo-swatch" aria-hidden="true"><span class="sw-light">${logo(k, "light", 18)}</span><span class="sw-dark">${logo(k, "dark", 18)}</span></span>
+      </button>
+      <button type="button" class="opt-pick" data-pick aria-pressed="false" aria-label="Choose logo ${k}">Choose</button>
+    </div>`).join("");
+  // swatches live inside a button: keep their inner roles out of the accessibility tree
+  logoOpts.querySelectorAll(".logo-swatch [role=img]").forEach((n) => n.removeAttribute("role"));
+  logoOpts.querySelectorAll(".logo-swatch img").forEach((n) => n.setAttribute("alt", ""));
+
+  document.querySelector(".side").addEventListener("click", (e) => {
+    const opt = e.target.closest(".opt");
+    if (!opt) return;
+    const kind = opt.dataset.kind;
+    const key = opt.dataset.key;
+    if (e.target.closest("[data-pick]")) {
+      state.chosen[kind] = state.chosen[kind] === key ? null : key;
+      if (state.chosen[kind]) state[kind === "nav" ? "previewNav" : "previewLogo"] = key;
+      persist();
+      render();
+    } else if (e.target.closest("[data-preview]")) {
+      state[kind === "nav" ? "previewNav" : "previewLogo"] = key;
+      render();
+    }
+  });
+  document.querySelectorAll("[data-device]").forEach((b) => b.addEventListener("click", () => { state.device = b.dataset.device; render(); }));
+  document.querySelectorAll("[data-ctx]").forEach((b) => b.addEventListener("click", () => { state.ctx = b.dataset.ctx; render(); }));
+
+  function persist() {
+    try {
+      if (state.chosen.nav || state.chosen.logo) localStorage.setItem(STORE, JSON.stringify(state.chosen));
+      else localStorage.removeItem(STORE);
+    } catch (e) { /* ignore */ }
+  }
+  const label = (kind, key) => (kind === "nav" ? `${key} · ${NAVS[key].name}` : `${key} · ${LOGOS[key].name}`);
+  function choiceSentence() {
+    const { nav, logo: lg } = state.chosen;
+    const parts = [];
+    if (nav) parts.push(`navbar ${nav} “${NAVS[nav].name}”`);
+    if (lg) parts.push(`logo ${lg} “${LOGOS[lg].name}”${lg === "1" ? " (official)" : " (concept)"}`);
+    return `HealthSource navbar review — I choose ${parts.join(" with ")}. Please implement this on the live site.`;
+  }
+  function paintChrome() {
+    document.querySelectorAll(".opt").forEach((o) => {
+      const kind = o.dataset.kind;
+      const key = o.dataset.key;
+      const prev = (kind === "nav" ? state.previewNav : state.previewLogo) === key;
+      const chosen = state.chosen[kind] === key;
+      o.dataset.previewing = String(prev);
+      o.dataset.chosen = String(chosen);
+      o.querySelector("[data-preview]").setAttribute("aria-pressed", String(prev));
+      const pick = o.querySelector("[data-pick]");
+      pick.setAttribute("aria-pressed", String(chosen));
+      pick.textContent = chosen ? "✓ Chosen" : "Choose";
+    });
+    document.querySelectorAll("[data-device]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.device === state.device)));
+    document.querySelectorAll("[data-ctx]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.ctx === state.ctx)));
+    document.getElementById("stageTitle").innerHTML =
+      `${state.previewNav} · ${esc(NAVS[state.previewNav].name)} <span style="color:rgba(255,255,255,.4)">+</span> Logo ${state.previewLogo}` +
+      `<small>${esc(LOGOS[state.previewLogo].name)} · ${state.device === "phone" ? "Phone 390 px" : "Desktop 1280 px"} · try the menus — nothing navigates</small>`;
+    document.getElementById("recText").textContent = `${label("nav", REC.nav)} + ${label("logo", REC.logo)}`;
+    const { nav, logo: lg } = state.chosen;
+    document.getElementById("choiceText").innerHTML =
+      nav || lg ? `${nav ? esc(label("nav", nav)) : "<em>no navbar yet</em>"} + ${lg ? esc(label("logo", lg)) : "<em>no logo yet</em>"}` : "<em>Nothing chosen yet</em>";
+    document.getElementById("copyBtn").disabled = !(nav || lg);
+    document.getElementById("resetBtn").disabled = !(nav || lg);
+  }
+
+  const status = document.getElementById("copyStatus");
+  const fallback = document.getElementById("copyFallback");
+  document.getElementById("copyBtn").addEventListener("click", async () => {
+    const text = choiceSentence();
+    fallback.value = text;
+    try {
+      await navigator.clipboard.writeText(text);
+      fallback.hidden = true;
+      status.textContent = "Copied — paste it back in chat.";
+    } catch (e) {
+      fallback.hidden = false;
+      fallback.focus();
+      fallback.select();
+      status.textContent = "Clipboard blocked — text selected below, press ⌘/Ctrl + C.";
+    }
+  });
+  document.getElementById("resetBtn").addEventListener("click", () => {
+    state.chosen = { nav: null, logo: null };
+    state.previewNav = REC.nav;
+    state.previewLogo = REC.logo;
+    persist();
+    fallback.hidden = true;
+    status.textContent = "Selection cleared.";
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
