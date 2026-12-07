@@ -7,6 +7,7 @@ import { PageHero } from "@/components/PageHero";
 import { BlockList } from "@/components/Blocks";
 import { Tiles } from "@/components/Tiles";
 import { Cta } from "@/components/Cta";
+import { absoluteSiteUrl } from "@/lib/site-url";
 
 function resolve(slug: string): Page | undefined {
   const p = getPage(`/blog/${slug}/`);
@@ -50,12 +51,20 @@ export default async function BlogSlug({ params }: PageProps<"/blog/[slug]">) {
   const ld = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    "@id": `${absoluteSiteUrl(page.path)}#article`,
     headline: page.title,
-    datePublished: page.published,
-    dateModified: page.modified,
+    description: page.description || pageSummary(page, 180),
+    datePublished: page.published || undefined,
+    dateModified: page.modified || undefined,
+    image: pageImage(page) ? absoluteSiteUrl(pageImage(page)!.src) : undefined,
     author: page.author ? { "@type": "Person", name: page.author } : undefined,
-    publisher: { "@type": "Organization", name: "HealthSource Chiropractic" },
-    mainEntityOfPage: page.path,
+    publisher: {
+      "@type": "Organization",
+      name: "HealthSource Chiropractic",
+      url: absoluteSiteUrl("/"),
+      logo: { "@type": "ImageObject", url: absoluteSiteUrl("/brand/HealthSource-Logo-full.svg") },
+    },
+    mainEntityOfPage: { "@type": "WebPage", "@id": absoluteSiteUrl(page.path) },
   };
 
   return (

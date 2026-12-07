@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site, clinics } from "@/lib/content";
 import { PHONE } from "@/lib/contact";
 import { BrandLogo } from "./Header";
+import { prefixInternalHtmlUrls } from "@/lib/site-url";
 
 const LEGAL = ["Good Faith Estimate", "HIPAA Notice", "Privacy Policy", "Terms of Use", "Accessibility Statement", "Sitemap"];
 
@@ -99,7 +100,7 @@ export function Footer() {
 
         <div className="footer__legal" id="disclosures">
           <h3 className="t-label">Offer disclosures</h3>
-          <p dangerouslySetInnerHTML={{ __html: site.disclaimerHtml }} />
+          <p dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(site.disclaimerHtml) }} />
         </div>
         <p className="footer__copy">© HealthSource America&rsquo;s Chiropractor. All Rights Reserved.</p>
       </div>

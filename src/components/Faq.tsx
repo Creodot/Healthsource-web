@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { prefixInternalHtmlUrls } from "@/lib/site-url";
 
 /** Native <details> accordion: keyboard and screen-reader accessible without JS. */
 export function FaqItem({ q, a, open }: { q: string; a: string; open?: boolean }) {
@@ -8,7 +9,7 @@ export function FaqItem({ q, a, open }: { q: string; a: string; open?: boolean }
         <span>{q}</span>
         <span className="faq-item__icon" aria-hidden="true" />
       </summary>
-      <div className="faq-item__answer" dangerouslySetInnerHTML={{ __html: a }} />
+      <div className="faq-item__answer" dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(a) }} />
     </details>
   );
 }

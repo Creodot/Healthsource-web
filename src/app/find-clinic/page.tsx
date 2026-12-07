@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
 import { getPage, clinics, clinicsLite, serviceOptions } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
@@ -15,7 +16,13 @@ export const metadata: Metadata = pageMetadata(
 export default function FindClinicPage() {
   return (
     <div className="finder-page">
-      <Suspense fallback={<p className="container muted" style={{ paddingBlock: 40 }}>Loading clinic finder…</p>}>
+      <Suspense fallback={
+        <section className="container" aria-labelledby="clinic-finder-title" style={{ paddingBlock: 48 }}>
+          <h1 id="clinic-finder-title" className="t-h2">Find a HealthSource Clinic Near You</h1>
+          <p className="muted" style={{ marginTop: 12 }}>Search {clinics.length} clinics by city, state, or ZIP code, or browse the complete clinic directory.</p>
+          <Link className="arrow-link" href="/sitemap/" style={{ marginTop: 20 }}>Browse all clinic locations <span aria-hidden="true">→</span></Link>
+        </section>
+      }>
         <ClinicFinder clinics={clinicsLite()} services={serviceOptions()} />
       </Suspense>
     </div>

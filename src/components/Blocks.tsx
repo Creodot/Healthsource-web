@@ -3,6 +3,7 @@ import { designWidth, getPage, pageImage, stripHtml, truncate, type Block, type 
 import { Pic } from "./Pic";
 import { FaqItem } from "./Faq";
 import { Tiles } from "./Tiles";
+import { prefixInternalHtmlUrls } from "@/lib/site-url";
 
 const isIcon = (i: Img) => i.src.endsWith(".svg") || (designWidth(i) > 0 && designWidth(i) <= 160);
 /** Logos, product shots and small graphics should never be cropped. */
@@ -100,12 +101,12 @@ function Products({ items }: { items: Product[] }) {
             {p.label && <p className="product__badge">{p.label}</p>}
             <h3 className="product__name">{p.name}</h3>
             {p.desc.map((d, k) => (
-              <p key={k} className="product__desc" dangerouslySetInnerHTML={{ __html: d }} />
+              <p key={k} className="product__desc" dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(d) }} />
             ))}
             <h4 className="product__benefits-title">{p.benefitsTitle}</h4>
             <ul className="product__benefits">
               {p.benefits.map((b, k) => (
-                <li key={k} dangerouslySetInnerHTML={{ __html: b }} />
+                <li key={k} dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(b) }} />
               ))}
             </ul>
           </div>
@@ -139,7 +140,7 @@ function MediaCards({ items }: { items: Card[] }) {
             </div>
             <Tag className="media-card__title">{c.title}</Tag>
             {c.paras.map((p, k) => (
-              <p key={k} dangerouslySetInnerHTML={{ __html: p }} />
+              <p key={k} dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(p) }} />
             ))}
           </article>
         );
@@ -219,7 +220,7 @@ export function BlockList({ blocks, headingOffset = 0, cards = false }: { blocks
     }
     // a short label-like paragraph right before a list titles it ("Conditions That Benefit from")
     if (b.t === "p" && blocks[i + 1]?.t === "list" && stripHtml(b.html).length < 60 && !/[.!?:]$/.test(stripHtml(b.html).trim())) {
-      out.push(<p key={key} className="list-title" dangerouslySetInnerHTML={{ __html: b.html }} />);
+      out.push(<p key={key} className="list-title" dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(b.html) }} />);
       continue;
     }
     // consecutive lists read as one multi-column list
@@ -233,7 +234,7 @@ export function BlockList({ blocks, headingOffset = 0, cards = false }: { blocks
             return (
               <Tag key={k}>
                 {l.items.map((it, j) => (
-                  <li key={j} dangerouslySetInnerHTML={{ __html: it }} />
+                  <li key={j} dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(it) }} />
                 ))}
               </Tag>
             );
@@ -250,7 +251,7 @@ export function BlockList({ blocks, headingOffset = 0, cards = false }: { blocks
         break;
       }
       case "p":
-        out.push(<p key={key} dangerouslySetInnerHTML={{ __html: b.html }} />);
+        out.push(<p key={key} dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(b.html) }} />);
         break;
       case "label":
         out.push(
@@ -264,7 +265,7 @@ export function BlockList({ blocks, headingOffset = 0, cards = false }: { blocks
         out.push(
           <Tag key={key}>
             {b.items.map((it, j) => (
-              <li key={j} dangerouslySetInnerHTML={{ __html: it }} />
+              <li key={j} dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(it) }} />
             ))}
           </Tag>,
         );
@@ -332,7 +333,7 @@ export function BlockList({ blocks, headingOffset = 0, cards = false }: { blocks
                 {b.rows.map((r, j) => (
                   <tr key={j}>
                     {r.map((c, k) => (
-                      <td key={k} dangerouslySetInnerHTML={{ __html: c }} />
+                      <td key={k} dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(c) }} />
                     ))}
                   </tr>
                 ))}

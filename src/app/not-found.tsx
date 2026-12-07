@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
+
+export const metadata: Metadata = {
+  title: { absolute: "Page Not Found | HealthSource" },
+  description: "The page may have moved. Browse HealthSource services, find a clinic, or return to the homepage.",
+  robots: { index: false, follow: true },
+};
 
 export default function NotFound() {
   return (

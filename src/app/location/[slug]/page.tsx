@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { clinics, getClinic, getPage, pagesOfType, DAY_LABEL, designWidth, type Clinic } from "@/lib/content";
+import { clinics, clinicPhoto, getClinic, getPage, pagesOfType, DAY_LABEL, designWidth, truncate, type Clinic } from "@/lib/content";
 import { PageHero } from "@/components/PageHero";
 import { Pic } from "@/components/Pic";
 import { Cta } from "@/components/Cta";
-import { assetPath } from "@/lib/site-url";
+import { absoluteSiteUrl, assetPath, prefixInternalHtmlUrls } from "@/lib/site-url";
 
 // Every valid slug is generated at build time; static hosts serve their 404 page for unknown slugs.
 export const dynamicParams = false;
@@ -19,13 +19,26 @@ export async function generateMetadata({ params }: PageProps<"/location/[slug]">
   const c = getClinic(slug);
   if (!c) return {};
   const page = getPage(c.path);
-  const photo = c.details?.photos.find((p) => p.src.startsWith("/"));
-  const description = `${c.name} — chiropractic care at ${c.fullAddress}. Call ${c.phone} or book an appointment online.`;
+  const photo = clinicPhoto(c);
+  const description = truncate(`Chiropractic care in ${c.city}, ${c.state}. ${c.phone ? `Call ${c.phone} or ` : ""}book online at HealthSource ${c.title}.`, 160);
   return {
-    title: `${c.title}, ${c.state} Chiropractor`,
+    title: { absolute: `${c.title} Chiropractor | HealthSource` },
     description,
     alternates: { canonical: assetPath(c.path) },
-    openGraph: { title: c.name, description, url: assetPath(c.path), ...(photo ? { images: [{ url: assetPath(photo.src), alt: photo.alt }] } : {}) },
+    openGraph: {
+      title: c.name,
+      description,
+      url: absoluteSiteUrl(c.path),
+      siteName: "HealthSource Chiropractic",
+      type: "website",
+      images: [{ url: assetPath(photo?.src || "/og/healthsource-home.jpg"), width: photo?.w || 1200, height: photo?.h || 630, alt: photo?.alt || "HealthSource Chiropractic team member welcoming a patient" }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: c.name,
+      description,
+      images: [{ url: assetPath(photo?.src || "/og/healthsource-home.jpg"), alt: photo?.alt || "HealthSource Chiropractic team member welcoming a patient" }],
+    },
     other: page?.modified ? { "article:modified_time": page.modified } : {},
   };
 }
@@ -35,15 +48,36 @@ function telHref(p: string) {
 }
 
 function jsonLd(c: Clinic) {
+  const photo = clinicPhoto(c);
+  const days: Record<string, string> = { Sun: "Sunday", Mo: "Monday", Tu: "Tuesday", Wed: "Wednesday", Th: "Thursday", Fri: "Friday", Sat: "Saturday" };
+  const to24Hour = (hour: string, minute: string, period: string) =>
+    `${String((Number(hour) % 12) + (period.toUpperCase() === "PM" ? 12 : 0)).padStart(2, "0")}:${minute}`;
+  const openingHoursSpecification = c.hours.flatMap(({ day, closed, ranges }) => {
+    if (closed || !days[day]) return [];
+    return ranges.flatMap((range) => {
+      const match = range.match(/^(\d{1,2}):(\d{2})\s*(AM|PM)\s*–\s*(\d{1,2}):(\d{2})\s*(AM|PM)$/i);
+      if (!match) return [];
+      return [{
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: `https://schema.org/${days[day]}`,
+        opens: to24Hour(match[1], match[2], match[3]),
+        closes: to24Hour(match[4], match[5], match[6]),
+      }];
+    });
+  });
   return {
     "@context": "https://schema.org",
     "@type": ["MedicalBusiness", "LocalBusiness"],
+    "@id": `${absoluteSiteUrl(c.path)}#clinic`,
     name: c.name,
-    url: c.url,
+    url: absoluteSiteUrl(c.path),
+    sameAs: c.details?.sameAs,
     telephone: c.phone,
     email: c.email || undefined,
     address: { "@type": "PostalAddress", streetAddress: [c.address, c.address2].filter(Boolean).join(", "), addressLocality: c.city, addressRegion: c.state, postalCode: c.zip, addressCountry: "US" },
     geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lng },
+    openingHoursSpecification: openingHoursSpecification.length ? openingHoursSpecification : undefined,
+    image: photo ? absoluteSiteUrl(photo.src) : undefined,
   };
 }
 
@@ -175,7 +209,7 @@ export default async function ClinicPage({ params }: PageProps<"/location/[slug]
             <h2 id="team-title" className="t-h2">
               Meet The Team
             </h2>
-            {d.intro && <p className="prose pretty" style={{ marginTop: 24 }} dangerouslySetInnerHTML={{ __html: d.intro }} />}
+            {d.intro && <p className="prose pretty" style={{ marginTop: 24 }} dangerouslySetInnerHTML={{ __html: prefixInternalHtmlUrls(d.intro) }} />}
             {d.team.length > 0 && (
               <div className="team" style={{ marginTop: 40 }}>
                 {d.team.map((t) => (

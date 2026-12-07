@@ -11,3 +11,8 @@ export function assetPath(path: string): string {
 export function absoluteSiteUrl(path: string): string {
   return `${SITE_ORIGIN}${assetPath(path)}`;
 }
+
+/** Prefix root-relative URLs embedded in the migrated content for project Pages hosting. */
+export function prefixInternalHtmlUrls(html: string): string {
+  return html.replace(/(\b(?:href|src)=["'])(\/(?!\/)[^"']*)(["'])/gi, (_match, before: string, path: string, after: string) => `${before}${assetPath(path)}${after}`);
+}

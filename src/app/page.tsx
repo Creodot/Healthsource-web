@@ -21,13 +21,47 @@ import { Pic } from "@/components/Pic";
 import { HeroSearch } from "@/components/HeroSearch";
 import { Cta } from "@/components/Cta";
 import { FaqItem, ArrowLink } from "@/components/Faq";
-import { assetPath } from "@/lib/site-url";
+import { absoluteSiteUrl, assetPath } from "@/lib/site-url";
 
 export const metadata: Metadata = {
   title: { absolute: "HealthSource Chiropractic – Your Trusted Local Chiropractor" },
   description:
-    "Whether you’re seeking relief from back, neck, or joint pain, or simply aiming to live a healthier, pain-free life, our experienced team is here to help you get back to doing what you love, pain-free!",
+    "Explore modern chiropractic care and rehabilitation at HealthSource. Find a nearby clinic for personalized care, pain relief, and same-day appointments.",
   alternates: { canonical: assetPath("/") },
+  openGraph: {
+    title: "HealthSource Chiropractic | Modern Care, Close to Home",
+    description: "Explore modern chiropractic care and rehabilitation, then find a HealthSource clinic near you.",
+    url: absoluteSiteUrl("/"),
+    siteName: "HealthSource Chiropractic",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: assetPath("/og/healthsource-home.jpg"), width: 1200, height: 630, alt: "HealthSource team member welcoming a patient at the clinic" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "HealthSource Chiropractic | Modern Care, Close to Home",
+    description: "Explore modern chiropractic care and rehabilitation, then find a HealthSource clinic near you.",
+    images: [{ url: assetPath("/og/healthsource-home.jpg"), alt: "HealthSource team member welcoming a patient at the clinic" }],
+  },
+};
+
+const homeStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${absoluteSiteUrl("/")}#webpage`,
+  url: absoluteSiteUrl("/"),
+  name: "HealthSource Chiropractic – Your Trusted Local Chiropractor",
+  description: "Explore modern chiropractic care and rehabilitation at HealthSource. Find a nearby clinic for personalized care, pain relief, and same-day appointments.",
+  inLanguage: "en-US",
+  isPartOf: { "@id": `${absoluteSiteUrl("/")}#website` },
+  about: { "@id": `${absoluteSiteUrl("/")}#organization` },
+  primaryImageOfPage: {
+    "@type": "ImageObject",
+    url: absoluteSiteUrl("/og/healthsource-home.jpg"),
+    width: 1200,
+    height: 630,
+    caption: "HealthSource team member welcoming a patient at the clinic",
+  },
 };
 
 const home = getPage("/")!;
@@ -40,7 +74,7 @@ const after = (pred: (b: Block) => boolean, offset = 1) => {
 };
 const text = (b: Block | undefined) => (b && b.t === "p" ? stripHtml(b.html) : "");
 
-const heroImg: Img = { src: "/media/polished/clinic-hero.png", w: 1672, h: 941, alt: "HealthSource team member welcoming a patient at the clinic" };
+const heroImg: Img = { src: "/media/polished/clinic-hero.webp", w: 1672, h: 941, alt: "HealthSource team member welcoming a patient at the clinic" };
 const features = ["Evaluation", "010-x-ray", "Calendar", "Medical-1"]
   .map((k) => {
     const im = findImg(k);
@@ -175,6 +209,7 @@ const STORY_STYLES = ["", "story-card--dark", "story-card--light", ""];
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeStructuredData).replace(/</g, "\\u003c") }} />
       {/* ------------------------------------------------------------ HERO */}
       <section className="hero" aria-labelledby="hero-title" data-nav-theme="photo">
         <div className="hero__media">

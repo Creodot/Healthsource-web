@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
-import { pagesOfType, primaryServices, pageImage, pageSummary } from "@/lib/content";
+import { getPage, pagesOfType, primaryServices, pageImage, pageSummary } from "@/lib/content";
+import { pageMetadata } from "@/lib/seo";
 import { PageHero } from "@/components/PageHero";
 import { Tiles } from "@/components/Tiles";
 import { Cta } from "@/components/Cta";
-import { assetPath } from "@/lib/site-url";
 
-export const metadata: Metadata = {
+const serviceIndexPage = getPage("/service/")!;
+
+export const metadata: Metadata = pageMetadata(serviceIndexPage, {
   title: "Chiropractic Services",
-  description:
-    "Chiropractic care, Progressive Rehab® + Functional Exercise, Laser Therapy, Spinal Decompression and more advanced services at HealthSource Chiropractic clinics.",
-  alternates: { canonical: assetPath("/service/") },
-};
+  description: "Explore chiropractic care, Progressive Rehab® + Functional Exercise, Laser Therapy, Spinal Decompression and more services at HealthSource clinics.",
+});
 
 export default function ServicesIndex() {
   const primary = primaryServices();

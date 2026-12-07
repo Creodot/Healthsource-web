@@ -268,7 +268,7 @@ const photoUse = (() => {
  * Picks an image that genuinely belongs to this clinic: a photo used only on this clinic's page whose
  * alt text names the clinic (exterior/front desk first), otherwise this clinic's own doctor portrait.
  */
-function clinicPhoto(c: Clinic): ClinicLite["photo"] {
+export function clinicPhoto(c: Clinic): ClinicLite["photo"] {
   const d = c.details;
   if (!d) return null;
   const local = (p: Img | null | undefined) => !!p && p.src.startsWith("/") && p.w > 0;
