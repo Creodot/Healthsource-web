@@ -3,12 +3,13 @@ import { pagesOfType, primaryServices, pageImage, pageSummary } from "@/lib/cont
 import { PageHero } from "@/components/PageHero";
 import { Tiles } from "@/components/Tiles";
 import { Cta } from "@/components/Cta";
+import { assetPath } from "@/lib/site-url";
 
 export const metadata: Metadata = {
   title: "Chiropractic Services",
   description:
     "Chiropractic care, Progressive Rehab® + Functional Exercise, Laser Therapy, Spinal Decompression and more advanced services at HealthSource Chiropractic clinics.",
-  alternates: { canonical: "/service/" },
+  alternates: { canonical: assetPath("/service/") },
 };
 
 export default function ServicesIndex() {

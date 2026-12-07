@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { Img } from "@/lib/content";
+import { assetPath } from "@/lib/site-url";
 
 type Props = {
   img: Img | null | undefined;
@@ -21,7 +22,7 @@ export function Pic({ img, fill, sizes = "100vw", priority, alt, className }: Pr
   const svg = img.src.endsWith(".svg");
   const altText = alt ?? img.alt ?? "";
   const common = {
-    src: img.src,
+    src: assetPath(img.src),
     className,
     sizes,
     unoptimized: svg,

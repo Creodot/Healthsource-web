@@ -21,12 +21,13 @@ import { Pic } from "@/components/Pic";
 import { HeroSearch } from "@/components/HeroSearch";
 import { Cta } from "@/components/Cta";
 import { FaqItem, ArrowLink } from "@/components/Faq";
+import { assetPath } from "@/lib/site-url";
 
 export const metadata: Metadata = {
   title: { absolute: "HealthSource Chiropractic – Your Trusted Local Chiropractor" },
   description:
     "Whether you’re seeking relief from back, neck, or joint pain, or simply aiming to live a healthier, pain-free life, our experienced team is here to help you get back to doing what you love, pain-free!",
-  alternates: { canonical: "/" },
+  alternates: { canonical: assetPath("/") },
 };
 
 const home = getPage("/")!;

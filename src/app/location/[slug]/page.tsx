@@ -5,11 +5,10 @@ import { clinics, getClinic, getPage, pagesOfType, DAY_LABEL, designWidth, type 
 import { PageHero } from "@/components/PageHero";
 import { Pic } from "@/components/Pic";
 import { Cta } from "@/components/Cta";
+import { assetPath } from "@/lib/site-url";
 
-// Every valid param is prerendered by generateStaticParams (navigations are static in production) and
-// unknown URLs are answered with a real 404 by src/proxy.ts, so the only uncached path through this page
-// is the not-found branch; opt out of instant-navigation validation rather than adding a loading shell.
-export const instant = false;
+// Every valid slug is generated at build time; static hosts serve their 404 page for unknown slugs.
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return clinics.map((c) => ({ slug: c.slug }));
@@ -25,8 +24,8 @@ export async function generateMetadata({ params }: PageProps<"/location/[slug]">
   return {
     title: `${c.title}, ${c.state} Chiropractor`,
     description,
-    alternates: { canonical: c.path },
-    openGraph: { title: c.name, description, url: c.path, ...(photo ? { images: [{ url: photo.src, alt: photo.alt }] } : {}) },
+    alternates: { canonical: assetPath(c.path) },
+    openGraph: { title: c.name, description, url: assetPath(c.path), ...(photo ? { images: [{ url: assetPath(photo.src), alt: photo.alt }] } : {}) },
     other: page?.modified ? { "article:modified_time": page.modified } : {},
   };
 }

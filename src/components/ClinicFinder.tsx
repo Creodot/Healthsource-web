@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { assetPath } from "@/lib/site-url";
 import type { ClinicLite } from "@/lib/content";
 import { norm, searchClinics, type Origin, type ServiceOption } from "@/lib/clinic-search";
 import { Pic } from "./Pic";
@@ -449,7 +450,7 @@ export function ClinicFinder({
                     ) : (
                       <div className="cf-row__placeholder" aria-hidden="true">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/brand/HealthSource-HS-mark.svg" alt="" width={36} height={36} />
+                        <img src={assetPath("/brand/HealthSource-HS-mark.svg")} alt="" width={36} height={36} />
                         <span>{c.title}</span>
                       </div>
                     )}

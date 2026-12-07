@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SITE_NAME } from "@/lib/seo";
 import { conditionGroups } from "@/lib/content";
+import { assetPath } from "@/lib/site-url";
 
 const interTight = Inter_Tight({
   variable: "--font-inter-tight",
@@ -14,7 +15,7 @@ const interTight = Inter_Tight({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
+  metadataBase: new URL((process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/+$/, "")),
   title: {
     default: "HealthSource Chiropractic – Your Trusted Local Chiropractor",
     template: `%s | ${SITE_NAME}`,
@@ -22,7 +23,10 @@ export const metadata: Metadata = {
   description:
     "Whether you’re seeking relief from back, neck, or joint pain, or simply aiming to live a healthier, pain-free life, HealthSource Chiropractic’s experienced team is here to help.",
   applicationName: SITE_NAME,
-  icons: { icon: "/brand/healthsource-favicon-3-300x300.png", apple: "/brand/healthsource-favicon-3-300x300.png" },
+  icons: {
+    icon: assetPath("/brand/healthsource-favicon-3-300x300.png"),
+    apple: assetPath("/brand/healthsource-favicon-3-300x300.png"),
+  },
   openGraph: { siteName: SITE_NAME, locale: "en_US", type: "website" },
 };
 

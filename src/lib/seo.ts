@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { Page } from "./content";
 import { pageImage, pageSummary } from "./content";
+import { assetPath } from "./site-url";
 
 export const SITE_NAME = "HealthSource Chiropractic";
 
@@ -11,14 +12,14 @@ export function pageMetadata(page: Page, overrides: Partial<Metadata> = {}): Met
   return {
     title,
     description,
-    alternates: { canonical: page.path },
+    alternates: { canonical: assetPath(page.path) },
     openGraph: {
       title,
       description,
-      url: page.path,
+      url: assetPath(page.path),
       siteName: SITE_NAME,
       type: page.type === "post" ? "article" : "website",
-      ...(img ? { images: [{ url: img.src, width: img.w || undefined, height: img.h || undefined, alt: img.alt }] } : {}),
+      ...(img ? { images: [{ url: assetPath(img.src), width: img.w || undefined, height: img.h || undefined, alt: img.alt }] } : {}),
       ...(page.type === "post" && page.published ? { publishedTime: page.published, modifiedTime: page.modified || undefined } : {}),
     },
     twitter: { card: img ? "summary_large_image" : "summary", title, description },

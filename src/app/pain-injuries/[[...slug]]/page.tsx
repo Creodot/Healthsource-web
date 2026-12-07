@@ -12,10 +12,8 @@ function resolve(slug?: string[]): Page | undefined {
   return p && (p.type === "condition" || p.type === "condition-index") ? p : undefined;
 }
 
-// Every valid param is prerendered by generateStaticParams (navigations are static in production) and
-// unknown URLs are answered with a real 404 by src/proxy.ts, so the only uncached path through this page
-// is the not-found branch; opt out of instant-navigation validation rather than adding a loading shell.
-export const instant = false;
+// Every valid slug is generated at build time; static hosts serve their 404 page for unknown slugs.
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return pagesOfType("condition-index", "condition").map((p) => ({ slug: p.path.split("/").filter(Boolean).slice(1) }));

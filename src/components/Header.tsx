@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { assetPath } from "@/lib/site-url";
 
 type NavLink = { label: string; href: string; external?: boolean };
 type PainGroup = { label: string; href: string; items: { label: string; href: string }[] };
@@ -27,10 +28,10 @@ export function BrandLogo({ size = "md", adaptive = false }: { size?: "md" | "sm
   const fullW = Math.round((fullH * 245) / 55);
   return (
     <span className="brand-logo" aria-hidden="true">
-      <Image src="/brand/HealthSource-HS-mark.svg" alt="" width={markH} height={markH} unoptimized preload loading="eager" className="brand-logo__mark" />
-      <Image src="/brand/HealthSource-Logo-full-reversed.svg" alt="" width={fullW} height={fullH} unoptimized preload loading="eager" className="brand-logo__full brand-logo__full--on-dark" />
+      <Image src={assetPath("/brand/HealthSource-HS-mark.svg")} alt="" width={markH} height={markH} unoptimized preload loading="eager" className="brand-logo__mark" />
+      <Image src={assetPath("/brand/HealthSource-Logo-full-reversed.svg")} alt="" width={fullW} height={fullH} unoptimized preload loading="eager" className="brand-logo__full brand-logo__full--on-dark" />
       {adaptive && (
-        <Image src="/brand/HealthSource-Logo-full.svg" alt="" width={fullW} height={fullH} unoptimized preload loading="eager" className="brand-logo__full brand-logo__full--on-light" />
+        <Image src={assetPath("/brand/HealthSource-Logo-full.svg")} alt="" width={fullW} height={fullH} unoptimized preload loading="eager" className="brand-logo__full brand-logo__full--on-light" />
       )}
     </span>
   );
