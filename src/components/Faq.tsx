@@ -17,9 +17,11 @@ export function FaqItem({ q, a, open }: { q: string; a: string; open?: boolean }
 export function ArrowLink({ href, children }: { href: string; children: React.ReactNode }) {
   const inner = (
     <>
-      {children}
+      <span className="arrow-link__text">{children}</span>
       <span className="arrow-link__icon" aria-hidden="true">
-        →
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M3 8h10M9 4l4 4-4 4" />
+        </svg>
       </span>
     </>
   );

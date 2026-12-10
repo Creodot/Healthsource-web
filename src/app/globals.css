@@ -416,27 +416,38 @@ h6 {
   --btn-fg: var(--black);
 }
 
+/* Text link + round arrow badge read as ONE link: the underline sits on the text only, and the
+   badge is a drawn arrow centred in a circle sized to the text (never a typed "→" glyph). */
 .arrow-link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 0.5em;
+  text-decoration: none;
+}
+.arrow-link__text {
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 1px;
 }
 .arrow-link__icon {
+  flex: none;
   display: inline-grid;
   place-items: center;
-  width: 20px;
-  height: 20px;
+  width: 1.5em;
+  height: 1.5em;
   border-radius: 50%;
   background: var(--dark-8);
-  transition: transform 0.35s var(--ease), background-color 0.35s var(--ease);
+  transition: transform 0.35s var(--ease), background-color 0.35s var(--ease), color 0.35s var(--ease);
+}
+.arrow-link__icon svg {
+  width: 0.75em;
+  height: 0.75em;
 }
 .on-dark .arrow-link__icon {
   background: var(--light-16);
 }
-.arrow-link:hover .arrow-link__icon {
+.arrow-link:hover .arrow-link__icon,
+.arrow-link:focus-visible .arrow-link__icon {
   transform: translateX(3px);
   background: var(--brand);
   color: var(--white);
@@ -1958,8 +1969,8 @@ h6 {
   align-items: end;
 }
 .cta__head--offer {
-  grid-template-columns: minmax(0, 7fr) minmax(280px, 4fr);
-  gap: clamp(40px, 6vw, 112px);
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(40px, 6vw, 80px);
 }
 .cta__intro {
   display: grid;
@@ -1975,43 +1986,34 @@ h6 {
   letter-spacing: -0.01em;
   color: var(--light-88);
 }
+/* Offer = a giant price set straight on the gradient (no card), right-aligned under its label. */
 .cta__offer {
   justify-self: end;
-  width: 100%;
-  max-width: 400px;
-  display: grid;
-  gap: 10px;
-  padding: 28px;
-  border-radius: var(--radius);
-  background: rgba(0, 0, 0, 0.18);
-  border: 1px solid var(--light-32);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
 }
 .cta__offer .t-label {
+  font-size: 13px;
   color: var(--light-88);
 }
 .cta__price {
-  font-size: var(--h1);
-  line-height: 1;
-  letter-spacing: -0.04em;
-}
-.cta__from {
-  font-size: 20px;
-  letter-spacing: -0.01em;
+  margin-top: 4px;
+  font-size: clamp(120px, 15.3vw, 220px);
+  line-height: 0.82;
+  font-weight: 500;
+  letter-spacing: -0.065em;
 }
 .cta__star {
-  font-size: 0.5em;
-  vertical-align: super;
-  margin-left: 2px;
-}
-.cta__note {
-  color: var(--light-88);
-  line-height: 1.4;
+  font-size: 0.33em;
+  vertical-align: top;
+  margin-left: 4px;
+  color: inherit;
+  text-decoration: none;
 }
 .cta__terms {
-  justify-self: start;
-  margin-top: 6px;
+  margin-top: 14px;
   font-size: 14px;
   text-decoration: underline;
   text-underline-offset: 4px;
@@ -2023,6 +2025,8 @@ h6 {
   }
   .cta__offer {
     justify-self: start;
+    align-items: flex-start;
+    text-align: left;
   }
 }
 .cta__tiles {

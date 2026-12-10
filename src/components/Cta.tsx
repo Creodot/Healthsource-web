@@ -9,7 +9,7 @@ export function Cta({
 }: {
   title?: string;
   text?: string;
-  offer?: { price: string; note: string } | null;
+  offer?: { price: string } | null;
 }) {
   return (
     <section className="cta" aria-labelledby="cta-title" data-nav-theme="gradient">
@@ -22,14 +22,13 @@ export function Cta({
         </div>
         {offer && (
           <div className="cta__offer">
-            <p className="t-label">New patient offer</p>
+            <p className="t-label">New patient offer · from</p>
             <p className="cta__price">
-              <span className="cta__from">from</span> {offer.price}
+              {offer.price}
               <a href="#disclosures" className="cta__star" aria-label="See offer disclosures">
                 *
               </a>
             </p>
-            <p className="cta__note">{offer.note}</p>
             <a href="#disclosures" className="cta__terms">
               Offer terms + eligibility
             </a>

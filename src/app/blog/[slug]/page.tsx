@@ -117,7 +117,7 @@ export default async function BlogSlug({ params }: PageProps<"/blog/[slug]">) {
               </div>
             )}
             <Link href="/blog/" className="arrow-link">
-              All articles <span className="arrow-link__icon" aria-hidden="true">←</span>
+              <span className="arrow-link__icon" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M13 8H3M7 4 3 8l4 4" /></svg></span> <span className="arrow-link__text">All articles</span>
             </Link>
           </div>
         </aside>

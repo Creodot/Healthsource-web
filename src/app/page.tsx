@@ -530,7 +530,7 @@ export default function Home() {
         </div>
       </section>
 
-      <Cta offer={offerPrice ? { price: offerPrice, note: "Offer varies by location. Same-day appointments available." } : null} />
+      <Cta offer={offerPrice ? { price: offerPrice } : null} />
     </>
   );
 }
