@@ -17,10 +17,30 @@ function fallbackDescription(page: Page): string {
   return `Learn more about ${page.title} from HealthSource Chiropractic and explore related care, services, and resources.`;
 }
 
+const TITLE_MAX = 60; // roughly what Google shows before cutting a title off
+const BRAND_SUFFIX = " | HealthSource";
+
+/** Cut at a word boundary within `max` characters, dropping dangling joiners ("+", "and", "–"…). No ellipsis. */
+function fitWords(s: string, max: number) {
+  if (s.length <= max) return s;
+  let out = s.slice(0, s.lastIndexOf(" ", max));
+  while (/[\s,;:+&|–-]$|\s(?:and|or|at|of|for|the|a|to|with|in)$/i.test(out)) out = out.replace(/(?:\s+(?:and|or|at|of|for|the|a|to|with|in)|[\s,;:+&|–-]+)$/i, "");
+  return out;
+}
+
+/**
+ * Search title, at most ~60 characters: the page title plus " | HealthSource" when both fit; a title
+ * that already names HealthSource, or is too long for the suffix, stands alone (cut at a word if needed).
+ */
+export function seoTitle(raw: string): { title: Metadata["title"]; text: string } {
+  const base = raw.replace(/\s*[-–|]\s*Health\s?Source(?:\s+Chiropractic)?\s*$/i, "").trim();
+  if (!/healthsource/i.test(base) && base.length + BRAND_SUFFIX.length <= TITLE_MAX) return { title: base, text: base + BRAND_SUFFIX };
+  const text = fitWords(base, TITLE_MAX);
+  return { title: { absolute: text }, text };
+}
+
 export function pageMetadata(page: Page, overrides: Partial<Metadata> = {}): Metadata {
-  const title = (page.seoTitle || page.title).replace(/\s*[-–|]\s*HealthSource Chiropractic\s*$/i, "");
-  const resolvedTitle = truncate(typeof overrides.title === "string" ? overrides.title : title, 54);
-  const socialTitle = /healthsource/i.test(resolvedTitle) ? resolvedTitle : `${resolvedTitle} | HealthSource`;
+  const { title: resolvedTitle, text: socialTitle } = seoTitle(typeof overrides.title === "string" ? overrides.title : page.seoTitle || page.title);
   const description = typeof overrides.description === "string"
     ? truncate(overrides.description, 160)
     : truncate(page.description || pageSummary(page, 180) || fallbackDescription(page), 160);
@@ -41,5 +61,6 @@ export function pageMetadata(page: Page, overrides: Partial<Metadata> = {}): Met
     },
     twitter: { card: "summary_large_image", title: socialTitle, description, images: [{ url: assetPath(socialImage.src), alt: socialImage.alt }] },
     ...overrides,
+    ...(typeof overrides.title === "string" ? { title: resolvedTitle } : {}),
   };
 }

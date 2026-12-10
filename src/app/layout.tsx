@@ -5,7 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SITE_NAME } from "@/lib/seo";
 import { conditionGroups, site } from "@/lib/content";
-import { absoluteSiteUrl, assetPath } from "@/lib/site-url";
+import { INDEXABLE, absoluteSiteUrl, assetPath } from "@/lib/site-url";
 import { DEFAULT_SOCIAL_IMAGE } from "@/lib/seo";
 
 const interTight = Inter_Tight({
@@ -29,10 +29,10 @@ export const metadata: Metadata = {
   publisher: SITE_NAME,
   referrer: "strict-origin-when-cross-origin",
   robots: {
-    index: true,
+    index: INDEXABLE,
     follow: true,
     googleBot: {
-      index: true,
+      index: INDEXABLE,
       follow: true,
       "max-image-preview": "large",
       "max-snippet": -1,

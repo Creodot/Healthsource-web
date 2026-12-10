@@ -81,6 +81,19 @@ function jsonLd(c: Clinic) {
   };
 }
 
+function breadcrumbLd(c: Clinic) {
+  const trail = [
+    { name: "Home", path: "/" },
+    { name: "Find a Clinic", path: "/find-clinic/" },
+    { name: c.title, path: c.path },
+  ];
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: trail.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, item: absoluteSiteUrl(t.path) })),
+  };
+}
+
 export default async function ClinicPage({ params }: PageProps<"/location/[slug]">) {
   const { slug } = await params;
   const c = getClinic(slug);
@@ -98,7 +111,7 @@ export default async function ClinicPage({ params }: PageProps<"/location/[slug]
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(c)).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([jsonLd(c), breadcrumbLd(c)]).replace(/</g, "\\u003c") }} />
       <PageHero
         eyebrow={`${c.stateFull} · Clinic`}
         title={c.name}

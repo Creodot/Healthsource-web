@@ -276,7 +276,8 @@ export function clinicPhoto(c: Clinic): ClinicLite["photo"] {
   const own = d.photos.filter((p) => local(p) && photoUse.get(p.src) === 1 && p.alt.toLowerCase().includes(title));
   const pick = own.find((p) => /exterior|entrance|front desk|reception|lobby|storefront|building/i.test(p.alt)) || own[0];
   if (pick) return { src: pick.src, w: pick.w, h: pick.h, alt: pick.alt, kind: "clinic" };
-  const doc = d.team.find((t) => local(t.photo));
+  // a "photo coming soon" silhouette is not a real portrait: fall back to the branded placeholder instead
+  const doc = d.team.find((t) => local(t.photo) && !/silhouette|coming soon/i.test(t.photo?.alt || ""));
   if (doc?.photo) return { src: doc.photo.src, w: doc.photo.w, h: doc.photo.h, alt: doc.photo.alt || `${doc.name}, ${c.name}`, kind: "doctor" };
   return null;
 }

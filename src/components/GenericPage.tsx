@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { getPage, slugParts, pageSummary, heroImageFor, type Page } from "@/lib/content";
+import { getPage, slugParts, pageSummary, heroImageFor, faqFrom, type Page } from "@/lib/content";
+import { absoluteSiteUrl } from "@/lib/site-url";
 import { PageHero } from "./PageHero";
 import { ContentSections } from "./Blocks";
 import { Cta } from "./Cta";
@@ -15,6 +16,30 @@ export function crumbsFor(page: Page) {
     else if (p) crumbs.push({ name: shortTitle(p), href: p.path });
   });
   return crumbs;
+}
+
+/** Breadcrumb trail (search-result breadcrumbs only; the site shows no visible breadcrumbs) + FAQ answers. */
+function structuredData(page: Page) {
+  const data: object[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: crumbsFor(page).map((c, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: c.name,
+        item: absoluteSiteUrl(c.href ?? page.path),
+      })),
+    },
+  ];
+  const faq = faqFrom(page).filter((f) => f.q.trim() && f.a.trim());
+  if (faq.length > 0)
+    data.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    });
+  return data;
 }
 
 function shortTitle(p: Page) {
@@ -49,6 +74,7 @@ export function GenericPage({
 }) {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData(page)).replace(/</g, "\\u003c") }} />
       <PageHero
         eyebrow={eyebrow ?? page.eyebrow}
         title={page.title}
