@@ -83,23 +83,6 @@ const features = ["Evaluation", "010-x-ray", "Calendar", "Medical-1"]
   })
   .filter(Boolean) as { img: Img; label: string }[];
 
-// The three "why choose" cards, led by their own figures (copy from the existing cards — no new claims).
-type Proof = { fig: string; small?: string; words?: boolean; title: string; text: string };
-const PROOF: Proof[] = [
-  {
-    fig: "25,000+",
-    title: "Compassionate, quality + personalized care",
-    text: "More than 25,000 patients have rated their experience with HealthSource 5-stars.",
-  },
-  {
-    fig: "Laser Therapy + Spinal Decompression",
-    words: true,
-    title: "The most modern therapies for accelerated healing",
-    text: "Scientifically-proven therapies that target the root cause of your pain and help aid in your body’s rehabilitation.",
-  },
-  { fig: "250+", small: "at 130+ locations", title: "Available to see you today", text: "Licensed chiropractors with same-day appointments." },
-];
-
 const ico = (d: ReactNode) => (
   <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
     {d}
@@ -225,41 +208,50 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ----------------------------------------------------------- ABOUT (proof-led) */}
-      <section className="section about-proof" aria-labelledby="about-title">
-        <div className="container">
-          <div className="about-proof__top">
+      {/* ----------------------------------------------------------- ABOUT (bento tiles) */}
+      <section className="section" aria-labelledby="about-title">
+        <div className="container about-bento">
+          <div className="about-bento__tile about-bento__intro">
+            <p className="t-label faint">About HealthSource</p>
             <div>
-              <p className="t-label faint">About HealthSource</p>
-              <h2 id="about-title" className="about-proof__title">
+              <h2 id="about-title" className="about-bento__title">
                 Welcome to HealthSource — the most modern, <span>highest-quality</span> chiropractic care.
               </h2>
+              <p className="about-bento__lead">
+                A technology-driven rehabilitation approach to pinpoint and treat the often-hidden causes of pain — with personalized treatment plans to help
+                you find relief.
+              </p>
             </div>
-            <p className="about-proof__lead">
-              A technology-driven rehabilitation approach to pinpoint and treat the often-hidden causes of pain — with personalized treatment plans to help
-              you find relief.
-            </p>
           </div>
-          <ol className="about-proof__list" aria-label="Why patients choose HealthSource">
-            {PROOF.map((p) => (
-              <li key={p.title}>
-                <p className={`about-proof__fig${p.words ? " about-proof__fig--words" : ""}`}>
-                  {p.fig}
-                  {p.small && <small>{p.small}</small>}
-                </p>
-                <h3>{p.title}</h3>
-                <p className="about-proof__text">{p.text}</p>
-              </li>
-            ))}
-          </ol>
-          <div className="about-proof__rail">
+          <div className="about-bento__tile about-bento__rated">
+            <p className="t-label">Compassionate, quality + personalized care</p>
+            <div>
+              <p className="about-bento__fig">25,000+</p>
+              <p className="about-bento__text">patients have rated their experience with HealthSource 5-stars.</p>
+            </div>
+          </div>
+          <div className="about-bento__tile about-bento__therapies">
+            <p className="t-label">The most modern therapies</p>
+            <div>
+              <h3>Laser Therapy + Spinal Decompression</h3>
+              <p className="about-bento__text">
+                Scientifically-proven therapies that target the root cause of your pain and help aid in your body’s rehabilitation.
+              </p>
+            </div>
+          </div>
+          <div className="about-bento__tile about-bento__today">
+            <p className="t-label">Available today</p>
+            <div>
+              <p className="about-bento__fig--sm">250+</p>
+              <p className="about-bento__text">licensed chiropractors at 130+ locations</p>
+            </div>
+          </div>
+          <div className="about-bento__tile about-bento__expect">
             <p>What to expect</p>
             <ul aria-label="What to expect">
               {features.map((f, i) => (
                 <li key={f.label}>
-                  <span className="about-proof__ico" aria-hidden="true">
-                    {EXPECT_ICONS[i]}
-                  </span>
+                  <span aria-hidden="true">{EXPECT_ICONS[i]}</span>
                   {f.label}
                 </li>
               ))}

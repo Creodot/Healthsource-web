@@ -1075,186 +1075,160 @@ h6 {
   }
 }
 
-/* ------------------------------------------------- about (proof-led) */
-/* Text-led: headline + short intro, the three reasons as big scannable figures, then a compact
-   "What to expect" strip with the four visit features. No photo, no extra CTA row. */
+/* --------------------------------------------------- about (bento tiles) */
+/* User-selected option D: headline tile, red 25,000+ tile, dark therapies tile, 250+ tile and a
+   "What to expect" list tile. Text-led: no photo, no extra CTA row. */
 
-.about-proof__top {
+.about-bento {
   display: grid;
-  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
-  gap: 32px 80px;
-  align-items: end;
-  padding-bottom: 48px;
-  border-bottom: 1px solid var(--ink);
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
 }
-.about-proof__title {
-  margin-top: 20px;
-  font-size: var(--h1);
-  line-height: 0.98;
-  letter-spacing: -0.04em;
+.about-bento__tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  min-width: 0;
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  background: var(--depth);
+}
+.about-bento__tile .t-label {
+  font-size: 13px;
+  color: var(--dark-64); /* readable on the gray tiles (faint fails contrast there) */
+}
+.about-bento__rated .t-label {
+  color: var(--white);
+}
+.about-bento__therapies .t-label {
+  color: var(--light-64);
+}
+.about-bento__intro {
+  grid-column: span 7;
+}
+.about-bento__title {
+  font-size: clamp(32px, 2.8vw, 40px);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
   text-wrap: balance;
-  max-width: 12.5em;
 }
-.about-proof__title span {
+.about-bento__title span {
   color: var(--brand);
   white-space: nowrap; /* keep "highest-quality" together */
 }
-.about-proof__lead {
-  font-size: 17px;
-  line-height: 1.45;
+.about-bento__lead {
+  margin-top: 16px;
+  max-width: 34em;
+  line-height: 1.5;
   color: var(--dark-64);
   text-wrap: pretty;
 }
-.about-proof__list {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+.about-bento__rated {
+  grid-column: span 5;
+  background: var(--brand);
+  color: var(--white);
 }
-.about-proof__list li {
-  display: grid;
-  align-content: start;
-  gap: 12px;
-  padding: 40px 40px 44px 0;
+.about-bento__fig {
+  font-size: clamp(64px, 6.1vw, 88px);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
 }
-.about-proof__list li + li {
-  padding-left: 40px;
-  border-left: 1px solid var(--dark-8);
-}
-.about-proof__fig {
-  font-size: clamp(56px, 5.3vw, 76px);
-  line-height: 0.9;
+.about-bento__fig--sm {
+  font-size: clamp(52px, 4.45vw, 64px);
+  line-height: 1;
   letter-spacing: -0.05em;
   color: var(--brand);
 }
-.about-proof__fig small {
-  font-size: 28px;
-  letter-spacing: -0.03em;
-  color: var(--ink);
-  margin-left: 6px;
-}
-.about-proof__fig--words {
-  font-size: clamp(30px, 2.8vw, 40px);
-  line-height: 1.02;
-  letter-spacing: -0.035em;
-  padding-top: 18px;
-  color: var(--ink);
-  max-width: 11em;
-}
-.about-proof__list h3 {
+.about-bento__text {
   margin-top: 12px;
-  font-size: 20px;
-  line-height: 1.15;
-  letter-spacing: -0.015em;
-  font-weight: 600;
-}
-.about-proof__text {
-  color: var(--dark-64);
+  max-width: 24em;
+  font-size: 17px;
   line-height: 1.4;
-  max-width: 26em;
 }
-.about-proof__rail {
-  display: grid;
-  grid-template-columns: auto repeat(4, minmax(0, 1fr));
-  align-items: stretch;
-  border-radius: var(--radius);
-  background: var(--depth);
+.about-bento__therapies {
+  grid-column: span 5;
+  background: var(--navy);
+  color: var(--white);
 }
-.about-proof__rail > p {
-  display: flex;
-  align-items: center;
-  padding: 0 28px;
+.about-bento__therapies h3 {
+  font-size: clamp(26px, 2.1vw, 30px);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+.about-bento__therapies .about-bento__text {
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--light-88);
+}
+.about-bento__today {
+  grid-column: span 3;
+  padding-inline: 32px;
+}
+.about-bento__today .about-bento__text {
+  font-size: 15px;
+  color: var(--dark-64);
+}
+.about-bento__expect {
+  grid-column: span 4;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 32px;
+  background: var(--white);
+  border: 1px solid var(--dark-16);
+}
+.about-bento__expect > p {
   font-weight: 600;
   font-size: 15px;
-  white-space: nowrap;
-  border-right: 1px solid var(--dark-8);
 }
-.about-proof__rail ul {
-  display: contents;
+.about-bento__expect ul {
   list-style: none;
-}
-.about-proof__rail li {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 20px 22px;
-  font-size: 15px;
-  line-height: 1.25;
-}
-.about-proof__rail li + li {
-  border-left: 1px solid var(--dark-8);
-}
-.about-proof__ico {
-  flex: none;
+  padding: 0;
   display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: var(--radius);
-  background: var(--white);
+  gap: 14px;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.about-bento__expect li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.about-bento__expect li > span {
+  flex: none;
+  display: flex;
+}
+.about-bento__expect svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
   color: var(--brand);
 }
 @media (max-width: 1100px) {
-  .about-proof__rail {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+  .about-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .about-proof__rail > p {
+  .about-bento__intro {
     grid-column: 1 / -1;
-    padding: 16px 22px;
-    border-right: 0;
-    border-bottom: 1px solid var(--dark-8);
   }
-  .about-proof__rail li:first-child {
-    border-left: 0;
+  .about-bento__rated,
+  .about-bento__therapies,
+  .about-bento__today,
+  .about-bento__expect {
+    grid-column: span 1;
   }
 }
 @media (max-width: 767px) {
-  .about-proof__top {
+  .about-bento {
     grid-template-columns: 1fr;
-    gap: 20px;
-    padding-bottom: 28px;
+    gap: 12px;
   }
-  .about-proof__title {
-    font-size: 38px;
+  .about-bento__tile {
+    padding: 28px 24px;
   }
-  .about-proof__list {
-    grid-template-columns: 1fr;
-  }
-  .about-proof__list li,
-  .about-proof__list li + li {
-    padding: 28px 0;
-    border-left: 0;
-  }
-  .about-proof__list li + li {
-    border-top: 1px solid var(--dark-8);
-  }
-  .about-proof__fig {
-    font-size: 60px;
-  }
-  .about-proof__fig--words {
+  .about-bento__title {
     font-size: 32px;
-    padding-top: 0;
-  }
-  .about-proof__rail {
-    grid-template-columns: 1fr 1fr;
-  }
-  .about-proof__rail > p {
-    padding: 16px 18px;
-  }
-  .about-proof__rail li {
-    padding: 16px;
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .about-proof__rail li + li {
-    border-left: 0;
-  }
-  .about-proof__rail li:nth-of-type(even) {
-    border-left: 1px solid var(--dark-8);
-  }
-  .about-proof__rail li:nth-of-type(n + 3) {
-    border-top: 1px solid var(--dark-8);
   }
 }
 
